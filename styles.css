@@ -253,6 +253,10 @@ h3 {
   color: var(--muted);
 }
 
+.card .pill {
+  align-self: flex-start;
+}
+
 /* Cards: equal height in a row */
 
 .card-grid {
@@ -281,6 +285,12 @@ h3 {
   text-decoration: none;
 }
 
+@media (min-width: 720px) {
+  .card-grid.two .card {
+    min-height: 520px;
+  }
+}
+
 .card h3 {
   margin: 0 0 10px;
   font-size: 22px;
@@ -300,6 +310,7 @@ h3 {
 }
 
 .card-foot {
+  display: block;
   margin: auto 0 0;
   padding-top: 16px;
   border-top: 1px solid var(--line);
@@ -383,7 +394,8 @@ h3 {
 /* Project pages */
 
 .back {
-  display: inline-block;
+  display: block;
+  width: fit-content;
   margin-bottom: 28px;
   font-size: 14px;
   color: var(--muted);
@@ -521,6 +533,9 @@ h3 {
 
   .bar-value {
     grid-column: 2;
+    justify-self: start;
+    margin-top: -6px;
+    font-size: 13px;
   }
 }
 
