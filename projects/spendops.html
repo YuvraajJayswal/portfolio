@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpendOps · Yash Jaiswal</title>
+  <meta name="description" content="SpendOps: an MCP-native spend management product for startups, with no AI inside it. Built and deployed in 24 hours by Yash Jaiswal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html">Yash Jaiswal</a>
+    <nav>
+      <a href="../ai-builds.html" aria-current="page">AI builds</a>
+      <a href="../about.html">About</a>
+      <a href="../work.html">Work</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="wrap page-hero">
+      <a class="back" href="../ai-builds.html">← AI builds</a>
+      <p class="pill">Built and deployed · Flagship</p>
+      <h1>SpendOps</h1>
+      <p class="lede">A spend tool with no AI inside it, built to be run by the AI you already use.</p>
+      <dl class="facts">
+        <div>
+          <dt>Role</dt>
+          <dd>Product, scope and delivery, solo</dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd>MVP built and deployed in 24 hours</dd>
+        </div>
+        <div>
+          <dt>Stack</dt>
+          <dd>v0, Vercel, Neon Postgres, GitHub, MCP, Claude</dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="wrap">
+      <div class="prose">
+
+        <h2>The problem</h2>
+        <p>Startups run on many SaaS tools, and renewals, costs and owners get lost across them. Forgotten renewals are quiet, recurring costs. The usual answer is another dashboard that someone has to remember to open, and most spend tools ask a small team to adopt yet another interface. That is where adoption usually stalls.</p>
+
+        <h2>The question I started with</h2>
+        <p>If people already work through an AI assistant, does the product need its own interface at all? I turned the question around. Instead of building an assistant into the software, I built software that an assistant can operate.</p>
+
+        <h2>What I decided</h2>
+        <p>There is no AI inside the app. A founder's own Claude connects through MCP, and SpendOps is the system of record it reads and writes. There is no built-in chatbot and no vendor-owned agent.</p>
+        <p>I cut hard to finish in 24 hours. The app is USD only, has no login in v1 (roles are display-only), and uses flat invoice fields on each subscription. Each subscription has two statuses, Active or Cancelled. I renamed "Department" to "Team." Access control and integrations were left for later. The goal of v1 was to prove the loop works.</p>
+
+        <h2>What it does</h2>
+        <p>It is a web app that stores a startup's subscriptions, plus four actions the assistant can call: create a subscription, list subscriptions, update one, and get upcoming renewals. A founder can ask their own Claude what is due next month and get an answer from real data.</p>
+
+        <h2>How I worked</h2>
+        <p>I used ChatGPT as a product-thinking partner for the PRD, scope and UX. I used Claude as technical lead for review, code, debugging and deployment. I built the app in v0, deployed it on Vercel with a Neon Postgres database, and moved the code to GitHub when my v0 credits ran out. The scope decisions were mine.</p>
+
+        <h2>What I took away</h2>
+        <p>When the assistant is the interface, the product's job is clean, structured data and clearly defined actions. The quality of the tool definitions matters as much as the screens.</p>
+
+        <h2>What's next</h2>
+        <p>Pull usage and spend context from the connected tools, so the assistant can analyse real SaaS usage and suggest actions. Then add authentication and roles, and multi-currency support.</p>
+
+        <div class="takeaway-box">
+          <p><strong>A note on status:</strong> this is a proof of concept, not a product with users. I'm presenting it as one, and I haven't claimed any usage numbers.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>Yash Jaiswal · Product Manager · Mumbai</span>
+    <span>© 2026</span>
+  </footer>
+
+</body>
+</html>

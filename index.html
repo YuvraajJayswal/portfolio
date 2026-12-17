@@ -3,197 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yash Jaiswal · Product</title>
-  <meta name="description" content="Product portfolio of Yash Jaiswal. Case studies on turning messy workflows into shipped products, with AI as a collaborator and as a product material.">
+  <title>Yash Jaiswal · Product Manager</title>
+  <meta name="description" content="Yash Jaiswal, Product Manager. AI products built end to end, and operations tools that turned manual workflows into software.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
   <header class="site-header">
-    <a class="brand" href="#top">Yash Jaiswal</a>
+    <a class="brand" href="index.html">Yash Jaiswal</a>
     <nav>
-      <a href="#work">Work</a>
-      <a href="#ai-builds">AI builds</a>
-      <a href="#about">About</a>
+      <a href="ai-builds.html">AI builds</a>
+      <a href="about.html">About</a>
+      <a href="work.html">Work</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
-  <main id="top">
+  <main>
 
-    <section class="hero">
-      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to Associate PM, PM and Founder's Office roles</p>
+    <section class="wrap hero">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Open to Associate Product Manager and Product Manager roles</p>
       <h1>I turn messy workflows into shipped products.</h1>
-      <p class="lede">I'm an Associate Product Manager at Webbtree. Before that I was a Product Analyst at AtomicAds, where I took manual, painful internal workflows and turned them into tools people used every day.</p>
-      <p class="lede">I do my best work when a problem is vague and someone needs to define it. I sit with the people doing the job, find where the time goes, and ship something that gives it back.</p>
+      <p class="lede">I'm an Associate Product Manager at Webbtree. I work best when a problem is vague and someone has to define it. I sit with the people doing the job, find where the time goes, and build something that gives it back.</p>
+      <p class="lede">Lately I build with AI, both as a collaborator and as the material I design products around.</p>
       <div class="actions">
-        <a class="button" href="#work">See the work</a>
+        <a class="button" href="ai-builds.html">See the AI builds</a>
         <a class="button ghost" href="https://drive.google.com/file/d/1se_l9qixnhWIRdSyvnbWaQ3aXkELmTfu/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
       </div>
     </section>
 
-    <section id="work" class="section">
-      <div class="section-head">
-        <p class="kicker">Work</p>
-        <h2>Every project started as a workflow someone hated.</h2>
-        <p>Each one leads with the result, then shows how I got there and what I chose not to build.</p>
-      </div>
-
-      <article class="case case-flagship">
-        <div class="case-meta">AtomicAds · Flagship</div>
-        <h3>Reporting Module</h3>
-        <p class="case-result">I turned a one-hour manual reporting routine into a 30-second workflow.</p>
-
-        <div class="compare" role="img" aria-label="Report generation time: about 1 hour before, under 30 seconds after">
-          <div class="bar-row">
-            <span class="bar-label">Before</span>
-            <div class="bar"><span class="fill before" style="--w:100%"></span></div>
-            <span class="bar-value">About 1 hour</span>
-          </div>
-          <div class="bar-row">
-            <span class="bar-label">After</span>
-            <div class="bar"><span class="fill after" style="--w:2%"></span></div>
-            <span class="bar-value">Under 30 seconds</span>
-          </div>
-        </div>
-
-        <div class="case-body">
-          <div>
-            <h4>The problem</h4>
-            <p>Campaign teams needed reports to see how their campaigns were performing. Each one was assembled by hand: collecting data from several sources, formatting it, checking the numbers, and preparing it for stakeholders.</p>
-          </div>
-          <div>
-            <h4>What I decided</h4>
-            <p>I started from the workflow, not a feature request. I broke the process into its four manual steps and treated each one as a candidate for automation. Automating only one step would have left the rest manual, so I automated the whole thing. I also standardised the report. That gives up some flexibility for each person, but it removes the dependency on whoever knew how to build a report by hand.</p>
-          </div>
-          <div>
-            <h4>What I did</h4>
-            <p>I gathered needs from campaign managers, operations and business stakeholders, turned them into requirements and user stories, and worked with engineering through the build and the first iterations.</p>
-          </div>
-          <div>
-            <h4>What I took away</h4>
-            <p>A bottleneck in daily operations is often a product opportunity in disguise. Defining the problem as a whole workflow kept the solution aimed at the full hour, not one part of it.</p>
-          </div>
-        </div>
-        <p class="case-note">Now over 500 reports a month. At the old pace that was roughly 500 hours of manual work, an estimate based on the original manual time.</p>
-      </article>
-
-      <div class="case-grid">
-        <article class="case">
-          <div class="case-meta">AtomicAds</div>
-          <h3>Campaign Taxonomy MVP</h3>
-          <p class="case-result">Weeks of manual naming checks now take minutes.</p>
-          <p>Campaign names were inconsistent, and checking them by hand was slow and varied from person to person. I defined the validation rules, turned them into requirements, and built an MVP with the technical team. It has validated over 1,000 names.</p>
-          <p class="takeaway"><strong>Takeaway:</strong> data quality is a product problem. The hard part was agreeing on the rules, more than building the check.</p>
-        </article>
-
-        <article class="case">
-          <div class="case-meta">AtomicAds</div>
-          <h3>Campaign Status Overview</h3>
-          <p class="case-result">Manager check-ins dropped from 45–60 minutes a day to about 15.</p>
-          <div class="compare compare-small" role="img" aria-label="Daily status check: 45 to 60 minutes before, about 15 minutes after">
-            <div class="bar-row">
-              <span class="bar-label">Before</span>
-              <div class="bar"><span class="fill before" style="--w:100%"></span></div>
-              <span class="bar-value">45–60 min</span>
-            </div>
-            <div class="bar-row">
-              <span class="bar-label">After</span>
-              <div class="bar"><span class="fill after" style="--w:26%"></span></div>
-              <span class="bar-value">~15 min</span>
-            </div>
-          </div>
-          <p>Managers were checking campaign status across several places every day. I brought it into one centralised view. The alternative was making each place easier to use, but removing the rounds entirely was the better fix.</p>
-          <p class="takeaway"><strong>Takeaway:</strong> a visibility tool earns its value by removing a routine. The measure is time saved, not features added.</p>
-        </article>
-
-        <article class="case">
-          <div class="case-meta">AtomicAds</div>
-          <h3>Pacing &amp; Margin Module</h3>
-          <p class="case-result">Near real-time visibility into campaign pacing, spend and margin against targets.</p>
-          <p>Most of my effort went into the business logic: how pacing, spend and margin are defined, and how they relate to each other. The definitions came before the screens, because the numbers only help if they mean the same thing to everyone. I worked through the requirements and product workflows with engineering.</p>
-          <p class="takeaway"><strong>Takeaway:</strong> in B2B SaaS, much of the product work is getting the business logic right.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="ai-builds" class="section">
+    <section class="wrap section" id="ai-builds">
       <div class="section-head">
         <p class="kicker">AI builds</p>
         <h2>Products I've built with AI, and where AI should stop.</h2>
         <p>Each one is labelled by how far it got.</p>
       </div>
 
-      <article class="case case-flagship">
-        <span class="pill">Built and deployed · Flagship</span>
-        <div class="case-meta">Solo project</div>
-        <h3>SpendOps</h3>
-        <p class="case-result">A spend tool with no AI inside it, built to be run by the AI you already use.</p>
+      <div class="card-grid">
+        <a class="card" href="projects/spendops.html">
+          <span class="pill">Built and deployed</span>
+          <h3>SpendOps</h3>
+          <p class="card-text">A spend tool with no AI inside it, built to be run by the AI you already use.</p>
+          <span class="card-link">Read the case →</span>
+        </a>
 
-        <div class="case-body">
-          <div>
-            <h4>The problem</h4>
-            <p>Startups run on many SaaS tools, and renewals, costs and owners get lost across them. The usual answer is yet another dashboard someone has to remember to open.</p>
-          </div>
-          <div>
-            <h4>What I decided</h4>
-            <p>I asked whether people who already work through an AI assistant need another interface at all. SpendOps is software an assistant can operate. It has no built-in chatbot. Your own Claude connects through MCP, and SpendOps is the system of record it reads and writes.</p>
-          </div>
-          <div>
-            <h4>What I built</h4>
-            <p>A web app that stores a startup's subscriptions, plus four actions Claude can call: create, list, update, and get upcoming renewals. I cut scope hard to finish in 24 hours: USD only, no login in v1, and two statuses. The goal was to prove the loop works end to end.</p>
-          </div>
-          <div>
-            <h4>What I took away</h4>
-            <p>When the assistant is the interface, the quality of the tool definitions matters as much as the screens. This is a proof of concept, not a product with users, and I present it that way.</p>
-          </div>
-        </div>
-      </article>
-
-      <div class="ai-grid">
-        <article class="ai-card">
+        <a class="card" href="projects/hiresync.html">
           <span class="pill muted">Concept</span>
           <h3>HireSync</h3>
-          <p class="tagline">AI that handles the recruiting busywork so people can make the hiring decisions.</p>
-          <p>The question I kept coming back to: where should AI assist a recruiter, and where would it be wrong to let it replace a person? In hiring, the stakes for candidates are high, so the answer shaped the whole concept.</p>
-        </article>
+          <p class="card-text">AI that handles the recruiting busywork so people can make the hiring decisions.</p>
+          <span class="card-link">Read the case →</span>
+        </a>
 
-        <article class="ai-card">
+        <a class="card" href="projects/resume-modifier.html">
           <span class="pill">Built</span>
           <h3>Resume Modifier</h3>
-          <p class="tagline">Tailors a resume to a job description without inventing experience.</p>
-          <p>It can change emphasis, order and wording, but it only works with experience the person actually has. The user decides what goes on the page. Trust turned out to be the product.</p>
-        </article>
-
-        <article class="ai-card">
-          <span class="pill">Built</span>
-          <h3>Meeting Summarizer</h3>
-          <p class="tagline">Meetings in, decisions and action items out.</p>
-          <p>The useful question was not whether an LLM can summarise a meeting. It was what someone who missed the meeting would need to know. Designing the output around that made it more useful than a generic summary.</p>
-        </article>
+          <p class="card-text">Tailors a resume to a job description without inventing experience.</p>
+          <span class="card-link">Read the case →</span>
+        </a>
       </div>
     </section>
 
-    <section id="about" class="section">
+    <section class="wrap section">
+      <div class="section-head">
+        <p class="kicker">Earlier work</p>
+        <h2>Operations tools at AtomicAds.</h2>
+        <p>Four case studies from my time as a Product Analyst, when I turned manual workflows into tools people used every day.</p>
+      </div>
+
+      <a class="link-card" href="work.html">
+        <div>
+          <strong>Reporting Module, and three more</strong>
+          <span>One hour of manual reporting became a 30-second workflow.</span>
+        </div>
+        <span class="arrow">See the work →</span>
+      </a>
+    </section>
+
+    <section class="wrap section">
       <div class="section-head">
         <p class="kicker">About</p>
         <h2>A product person with a finance and analytics background.</h2>
+        <p>About two and a half years across product, analytics and go-to-market, most recently as an Associate Product Manager at Webbtree.</p>
       </div>
-      <div class="about">
-        <p>I have a BBA in Finance and an MBA in Business Analytics, and about two and a half years of experience across product, analytics and go-to-market. I started as a data science intern, became a Product Analyst at AtomicAds, and now work as an Associate Product Manager at Webbtree, a talent-sourcing platform.</p>
-        <p>What I'm good at is the early, unclear part of a problem. I sit with the people doing the work, find where time is lost, decide what to build and what to leave out, and stay with it until it ships. I'm comfortable working close to founders and across product, data, operations and GTM.</p>
-        <p>I build with AI every day, both as a collaborator and as something to design products around. I'd rather show that in what I've built than describe it, so start with the work.</p>
-      </div>
+      <a class="text-link" href="about.html">More about me →</a>
     </section>
 
-    <section id="contact" class="section">
+    <section class="wrap section" id="contact">
       <div class="section-head">
         <p class="kicker">Contact</p>
-        <h2>If you're hiring, start with the Reporting Module and SpendOps.</h2>
-        <p>I'm open to Associate PM, PM and Founder's Office (Product/GTM) roles, including at AI-native teams.</p>
+        <h2>Let's talk about product roles.</h2>
+        <p>I'm looking for Associate Product Manager and Product Manager roles, including at AI-native teams. If you're hiring, start with SpendOps and Resume Modifier.</p>
       </div>
       <div class="contact-links">
         <a href="mailto:yuvraajjayswal@gmail.com">Email</a>
@@ -204,8 +106,8 @@
 
   </main>
 
-  <footer>
-    <span>Yash Jaiswal · Mumbai</span>
+  <footer class="site-footer">
+    <span>Yash Jaiswal · Product Manager · Mumbai</span>
     <span>© 2026</span>
   </footer>
 

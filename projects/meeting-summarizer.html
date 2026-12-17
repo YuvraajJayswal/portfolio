@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meeting Summarizer · Yash Jaiswal</title>
+  <meta name="description" content="Meeting Summarizer: an LLM workflow that turns meeting conversations into decisions, action items and follow-ups. Built by Yash Jaiswal.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html">Yash Jaiswal</a>
+    <nav>
+      <a href="../ai-builds.html" aria-current="page">AI builds</a>
+      <a href="../about.html">About</a>
+      <a href="../work.html">Work</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="wrap page-hero">
+      <a class="back" href="../ai-builds.html">← AI builds</a>
+      <p class="pill">Built</p>
+      <h1>Meeting Summarizer</h1>
+      <p class="lede">Meetings in, decisions and action items out.</p>
+      <dl class="facts">
+        <div>
+          <dt>Status</dt>
+          <dd>Built</dd>
+        </div>
+        <div>
+          <dt>Built with</dt>
+          <dd>LLM summarisation, information extraction, workflow automation</dd>
+        </div>
+        <div>
+          <dt>Focus</dt>
+          <dd>Information loss in knowledge work</dd>
+        </div>
+      </dl>
+    </section>
+
+    <div class="wrap">
+      <div class="prose">
+
+        <h2>The problem</h2>
+        <p>Teams spend a large share of their time in meetings, but the decisions and action items that come out of them often get lost. A decision nobody recorded gets re-argued later. An action nobody captured doesn't get done. The cost isn't the meeting itself. It's what disappears afterwards.</p>
+
+        <h2>How I framed it</h2>
+        <p>I treated it as an information extraction problem, not just a summarisation one. A summary tells you what was discussed. People need to know what was decided, who owns what, and what happens next.</p>
+
+        <h2>What I decided</h2>
+        <p>The output is structured rather than one paragraph. Decisions, actions and follow-ups sit in separate sections, which is easier to use and easier to check. The aim is extraction over compression: keep the items that matter, rather than making the transcript shorter.</p>
+
+        <h2>What it does</h2>
+        <p>It converts a meeting conversation into a summary, key decisions, action items and follow-ups. It runs as an automated workflow, so the documentation comes out in the same structure every time.</p>
+
+        <h2>What I haven't measured</h2>
+        <p>I haven't measured time saved, so I'm not claiming a number.</p>
+
+        <div class="takeaway-box">
+          <p><strong>Takeaway:</strong> the useful question isn't "can an LLM summarise this?" It's "what would someone who missed the meeting need to know?" Designing the output around that made it more useful than a generic summary.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <span>Yash Jaiswal · Product Manager · Mumbai</span>
+    <span>© 2026</span>
+  </footer>
+
+</body>
+</html>
