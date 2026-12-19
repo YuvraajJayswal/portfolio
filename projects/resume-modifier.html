@@ -18,35 +18,30 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <p class="kicker">AI workflow tool · Built</p>
-    <h1>Resume Modifier</h1>
-    <p class="lede">An AI tool that tailors a resume to a job description without inventing experience.</p>
-    <dl class="meta-row"><div><dt>Status</dt><dd>Built</dd></div><div><dt>Built with</dt><dd>LLMs, prompt engineering, structured workflows</dd></div><div><dt>Focus</dt><dd>Trust and user control</dd></div></dl>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap case">
-    <aside class="case-toc" aria-label="On this page">
-      <p class="kicker">On this page</p>
-      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
-    </aside>
-    <article class="case-main">
+<section class="dark page-hero"><div class="wrap">
+  <a class="back" href="../projects.html">← All projects</a>
+  <p class="kicker">AI workflow tool · Built</p>
+  <h1>Resume Modifier</h1>
+  <p class="lede">An AI tool that tailors a resume to a job description without inventing experience.</p>
+  <dl class="case-facts"><div><dt>Status</dt><dd>Built</dd></div><div><dt>Built with</dt><dd>LLMs, prompt engineering, structured workflows</dd></div><div><dt>Focus</dt><dd>Trust and user control</dd></div></dl>
+</div></section>
+<section class="paper"><div class="wrap case">
+  <aside class="case-toc" aria-label="On this page"><p class="kicker">On this page</p><a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a></aside>
+  <article class="case-main">
 <section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Every job application deserves a tailored resume. Most people send one generic resume, or spend hours customising each one by hand. Manual tailoring doesn't scale across many applications.</p></section>
 <section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Job seekers applying to several roles.</li></ul></section>
 <section class="cs-sec reveal" id="context"><h2>Context</h2><p>A generic resume loses to a targeted one. Most AI tools fix that with keywords and claims the candidate can't back up, which creates a different problem.</p></section>
@@ -60,19 +55,15 @@
   <div class="example-row"><b>Reframed</b><span>Automated campaign reporting for stakeholders, cutting each report from about an hour to under 30 seconds.</span></div>
 </div>
 <p class="cs-note">Illustrative. Every claim in the reframed line has to come from experience the person actually has.</p></section>
-<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num">Built</span><span class="metric-label">working tool. Usage and application results not yet measured.</span></li></ul></section>
-<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>Trust is the product. People only rely on AI-written content about themselves if it stays truthful and they stay in control.</li><li>Human and AI collaboration is a design decision, not a feature.</li></ul></section>
-    </article>
-  </div>
-</section>
-
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><div class="metric-list"><div class="metric"><span class="metric-num">Built</span><span class="metric-label">working tool. Usage and application results not yet measured.</span></div></div></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul class="learn-list"><li>Trust is the product. People only rely on AI-written content about themselves if it stays truthful and they stay in control.</li><li>Human and AI collaboration is a design decision, not a feature.</li></ul></section>
+  </article>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="../script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

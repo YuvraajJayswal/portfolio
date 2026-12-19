@@ -18,21 +18,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Yash Jaiswal","jobTitle":"Product Manager","url":"https://yuvraajjayswal.github.io/portfolio/","sameAs":["https://www.linkedin.com/in/yashjaiswal02/"],"knowsAbout":["Product management","AI products","Product analytics","Workflow automation"]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="index.html" aria-current="page">Home</a><a href="experience.html">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark hero">
-  <div class="wrap">
+<section class="dark hero"><div class="wrap">
+  <div>
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Product Manager · AI products and operations tools</p>
     <h1>Building products from ambiguity to execution.</h1>
     <p class="lede">I turn messy workflows and unclear problems into products people actually use. I combine product thinking, analytics and AI to solve operational problems.</p>
@@ -40,141 +41,180 @@
       <a class="btn btn-light" href="projects.html">View projects →</a>
       <a class="btn btn-ghost-dark" href="resume.html">Resume</a>
     </div>
-
-    <div class="flow-panel" role="img" aria-label="Reporting workflow: four manual steps taking about an hour, replaced by one generated report taking under 30 seconds">
-      <p class="flow-title">Reporting workflow · AtomicAds</p>
-      <div class="flow-line">
-        <span class="flow-tag">Before</span>
-        <span class="chip">Collect</span><span class="chip-arrow">→</span>
-        <span class="chip">Format</span><span class="chip-arrow">→</span>
-        <span class="chip">Validate</span><span class="chip-arrow">→</span>
-        <span class="chip">Prepare</span>
-        <span class="flow-result flow-muted">about 1 hour</span>
-      </div>
-      <div class="flow-line">
-        <span class="flow-tag">After</span>
-        <span class="chip-on">Generate report</span>
-        <span class="flow-result late">under 30 seconds</span>
-      </div>
-    </div>
-
-    <ul class="stats">
-      <li><span class="stat-num"><span data-count="500" data-suffix="+">500+</span></span><span class="stat-label">reports a month, down from about an hour each</span></li>
-      <li><span class="stat-num"><span data-count="1000" data-suffix="+">1,000+</span></span><span class="stat-label">campaign names validated, weeks reduced to minutes</span></li>
-      <li><span class="stat-num"><span data-count="24" data-suffix=" hrs">24 hrs</span></span><span class="stat-label">from idea to a deployed SpendOps MVP</span></li>
-    </ul>
   </div>
-</section>
-<section class="section paper" id="featured">
-  <div class="wrap">
-    <div class="section-head reveal">
-  <div>
-    <p class="kicker">Featured work</p>
-    <h2>The strongest product work, first.</h2>
+  <div class="console" data-tabs>
+    <div class="console-bar" role="tablist" aria-label="Examples of product work"><button class="console-tab" role="tab" id="tab-spendops" aria-controls="panel-spendops" aria-selected="true" tabindex="0">SpendOps</button><button class="console-tab" role="tab" id="tab-reporting" aria-controls="panel-reporting" aria-selected="false" tabindex="-1">Reporting</button><button class="console-tab" role="tab" id="tab-naming" aria-controls="panel-naming" aria-selected="false" tabindex="-1">Naming</button></div>
+    <div class="console-panel" role="tabpanel" id="panel-spendops" aria-labelledby="tab-spendops">
+  <div class="console-body">
+    <p class="console-status">Flagship · Built and deployed</p>
+    <div class="console-row"><div class="label">01 · Problem</div><p>SaaS tools pile up, and renewals, usage and owners get lost.</p></div>
+    <div class="console-row"><div class="label">02 · Product decision</div><p>Build software an assistant can operate, not another dashboard.</p></div>
+    <div class="console-row result"><div class="label">03 · Outcome</div><p>A working MVP deployed in 24 hours.</p></div>
   </div>
+  <div class="console-foot"><span>Three examples of product work</span><a href="projects/spendops.html">Read the case study →</a></div>
+</div>
+<div class="console-panel" role="tabpanel" id="panel-reporting" aria-labelledby="tab-reporting" hidden>
+  <div class="console-body">
+    <p class="console-status">AtomicAds · Shipped</p>
+    <div class="console-row"><div class="label">01 · Problem</div><p>Each report took about an hour: collect, format, validate, prepare.</p></div>
+    <div class="console-row"><div class="label">02 · Product decision</div><p>Automate the whole workflow, with one standard format.</p></div>
+    <div class="console-row result"><div class="label">03 · Outcome</div><p>Under 30 seconds per report, across 500+ reports a month.</p></div>
+  </div>
+  <div class="console-foot"><span>Three examples of product work</span><a href="projects/reporting-module.html">Read the case study →</a></div>
+</div>
+<div class="console-panel" role="tabpanel" id="panel-naming" aria-labelledby="tab-naming" hidden>
+  <div class="console-body">
+    <p class="console-status">AtomicAds · Shipped</p>
+    <div class="console-row"><div class="label">01 · Problem</div><p>Inconsistent campaign names made data hard to group and trust, and checking them by hand took weeks.</p></div>
+    <div class="console-row"><div class="label">02 · Product decision</div><p>Encode the naming rules in the product and apply them the same way every time.</p></div>
+    <div class="console-row result"><div class="label">03 · Outcome</div><p>1,000+ names validated, weeks reduced to minutes.</p></div>
+  </div>
+  <div class="console-foot"><span>Three examples of product work</span><a href="projects/campaign-taxonomy.html">Read the case study →</a></div>
+</div>
+</div>
+</div></section>
+<section class="impact"><div class="wrap"><div class="impact-grid">
+<div class="impact-cell reveal"><span class="impact-num" data-count="500" data-suffix="+">500+</span><span class="impact-label">reports a month, down from about an hour each</span><span class="impact-src">AtomicAds · Reporting Module</span></div>
+<div class="impact-cell reveal"><span class="impact-num" data-count="1000" data-suffix="+">1,000+</span><span class="impact-label">campaign names validated, weeks reduced to minutes</span><span class="impact-src">AtomicAds · Taxonomy MVP</span></div>
+<div class="impact-cell reveal"><span class="impact-num" data-count="30" data-suffix=" sec">30 sec</span><span class="impact-label">to generate a report, from about an hour</span><span class="impact-src">AtomicAds · Reporting Module</span></div>
+<div class="impact-cell reveal"><span class="impact-num" data-count="24" data-suffix=" hrs">24 hrs</span><span class="impact-label">from idea to a deployed SpendOps MVP</span><span class="impact-src">SpendOps</span></div>
+</div></div></section>
+<section class="section paper" id="featured"><div class="wrap">
+  <div class="section-head reveal">
+  <div><p class="kicker">Featured work</p><h2>The strongest product work, first.</h2></div>
   <p>Each one leads with the problem, then the decisions I made and what changed.</p><a class="more" href="projects.html">All projects →</a>
 </div>
 
-    <div class="grid">
-      <a class="card feature reveal" href="projects/spendops.html">
-        <div>
-          <span class="tag">Flagship · Built and deployed</span>
-          <h3 style="margin-top:14px">SpendOps</h3>
-          <p>An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.</p>
-          <span class="card-link">Read the case study →</span>
-        </div>
-        <ul class="feature-list">
-          <li><strong>Problem.</strong> SaaS tools pile up, and renewals, usage and owners get lost.</li>
-          <li><strong>Decision.</strong> Build software an assistant can operate, not another dashboard.</li>
-          <li><strong>Outcome.</strong> A working MVP deployed in 24 hours, with the full loop proven.</li>
-        </ul>
-      </a>
-    </div>
+  <a class="card feature reveal" href="projects/spendops.html">
+  <div class="feature-body">
+    <span class="tag">Flagship · Built and deployed</span>
+    <h3>SpendOps</h3>
+    <p>An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.</p>
+    <span class="card-link">Read the case study →</span>
+  </div>
+  <ul class="feature-list"><li><strong>Problem.</strong> SaaS tools pile up, and renewals, usage and owners get lost.</li><li><strong>Decision.</strong> Build software an assistant can operate, not another dashboard.</li><li><strong>Outcome.</strong> A working MVP deployed in 24 hours, with the full loop proven.</li></ul>
+</a>
 
-    <div class="grid grid-3" style="margin-top:20px">
-      <a class="card reveal" href="projects/resume-modifier.html">
-        <p class="card-cat">AI workflow tool</p>
-        <span class="tag">Built</span>
-        <h3>Resume Modifier</h3>
-        <p>Tailors a resume to a job description without inventing experience.</p>
-        <span class="card-link">Read the case study →</span>
-      </a>
-      <a class="card reveal" href="projects/reporting-module.html">
-        <p class="card-cat">AtomicAds · Product work</p>
-        <span class="tag muted">Shipped</span>
-        <h3>Reporting Module</h3>
-        <p>One hour of manual reporting became a 30-second workflow, at 500+ reports a month.</p>
-        <span class="card-link">Read the case study →</span>
-      </a>
-      <a class="card reveal" href="projects/campaign-taxonomy.html">
-        <p class="card-cat">AtomicAds · Product work</p>
-        <span class="tag muted">Shipped</span>
-        <h3>Campaign Taxonomy MVP</h3>
-        <p>Weeks of manual naming checks became a validation that runs in minutes.</p>
-        <span class="card-link">Read the case study →</span>
-      </a>
-    </div>
-  </div>
-</section>
-<section class="section tint" id="experience">
-  <div class="wrap">
-    <div class="section-head reveal">
-  <div>
-    <p class="kicker">Experience</p>
-    <h2>Product stories, not job titles.</h2>
-  </div>
+  <div class="grid grid-3" style="margin-top:20px"><a class="card reveal" href="projects/resume-modifier.html" data-cat="ai">
+  <p class="card-cat">AI workflow tool</p>
+  <span class="tag">Built</span>
+  <h3>Resume Modifier</h3>
+  <p>An AI tool that tailors a resume to a job description without inventing experience.</p>
+  <span class="card-link">Read the case study →</span>
+</a>
+<a class="card reveal" href="projects/reporting-module.html" data-cat="ops">
+  <p class="card-cat">AtomicAds · Flagship</p>
+  <span class="tag muted">Shipped</span>
+  <h3>Reporting Module</h3>
+  <p>I turned a one-hour manual reporting routine into a 30-second workflow.</p>
+  <span class="card-link">Read the case study →</span>
+</a>
+<a class="card reveal" href="projects/campaign-taxonomy.html" data-cat="ops">
+  <p class="card-cat">AtomicAds · Product work</p>
+  <span class="tag muted">Shipped</span>
+  <h3>Campaign Taxonomy MVP</h3>
+  <p>Weeks of manual naming checks became a validation that runs in minutes.</p>
+  <span class="card-link">Read the case study →</span>
+</a>
+</div>
+</div></section>
+<section class="section tint" id="experience"><div class="wrap">
+  <div class="section-head reveal">
+  <div><p class="kicker">Experience</p><h2>Product stories, not job titles.</h2></div>
   <p>Each role as the context, what I owned, the decisions I made, and what changed.</p><a class="more" href="experience.html">Full experience →</a>
 </div>
 
-    <div class="grid grid-2">
-      <div class="card reveal">
-        <p class="card-cat">AtomicAds · Product Analyst</p>
-        <h3>Turning manual operations into tools</h3>
-        <p>Campaign teams were spending hours on reports, naming checks and daily status rounds. I took those workflows from spotting the bottleneck through to iteration.</p>
-        <p class="impact-line"><strong>Impact.</strong> Report time from about an hour to under 30 seconds, at 500+ reports a month.</p>
-      </div>
-      <div class="card reveal">
-        <p class="card-cat">Associate Product Manager · B2B talent platform</p>
-        <h3>Product decisions on data-heavy surfaces</h3>
-        <p>Dashboards built on very large professional datasets have to stay fast and readable. I worked through the trade-offs and wrote the recommendation for the team.</p>
-        <p class="impact-line"><strong>Impact.</strong> A decision the team can build on, with the reasoning written down.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="section paper" id="how-i-work">
-  <div class="wrap">
-    <div class="section-head reveal">
-  <div>
-    <p class="kicker">How I work</p>
-    <h2>From problem discovery to measurement.</h2>
-  </div>
-  <p>The loop I run on every project. When measurement says the problem was wrong, I go back to discovery.</p>
+  <div class="grid grid-2"><article class="card reveal">
+  <p class="card-cat">AtomicAds · Product Analyst</p>
+  <h3>Turning manual operations into tools</h3>
+  <p>Campaign teams were spending hours on reports, naming checks and daily status rounds. I took those workflows from spotting the bottleneck through to iteration.</p>
+  <p class="impact-line"><strong>Impact.</strong> Report time from about an hour to under 30 seconds, at 500+ reports a month.</p>
+</article>
+<article class="card reveal">
+  <p class="card-cat">Associate Product Manager · B2B talent platform</p>
+  <h3>Product decisions on data-heavy surfaces</h3>
+  <p>Dashboards built on very large professional datasets have to stay fast and readable. I worked through the trade-offs and wrote the recommendation for the team.</p>
+  <p class="impact-line"><strong>Impact.</strong> A decision the team can build on, with the reasoning written down.</p>
+</article>
+</div>
+</div></section>
+<section class="section paper" id="how-i-work"><div class="wrap">
+  <div class="section-head reveal">
+  <div><p class="kicker">How I work</p><h2>From problem discovery to measurement.</h2></div>
+  <p>Select a stage to see the question I ask, the artifact I produce, and how it played out in real work.</p>
 </div>
 
-    <ol class="steps"><li class="step reveal"><span class="step-n">01</span><h3>Problem discovery</h3><p>Sit with the people doing the work, and find where time actually goes.</p></li><li class="step reveal"><span class="step-n">02</span><h3>Research</h3><p>Map the workflow and the data behind it before proposing a feature.</p></li><li class="step reveal"><span class="step-n">03</span><h3>Prioritisation</h3><p>Cut to the part that removes the most friction, and say what I'm not building.</p></li><li class="step reveal"><span class="step-n">04</span><h3>Prototype</h3><p>Build the smallest version that proves the loop works on real inputs.</p></li><li class="step reveal"><span class="step-n">05</span><h3>Execution</h3><p>Work with engineering to ship, then iterate on real use.</p></li><li class="step reveal"><span class="step-n">06</span><h3>Measurement</h3><p>Measure the outcome that matters, like time saved, not features added.</p></li></ol>
+  <div class="stages" data-tabs>
+  <div class="stage-list" role="tablist" aria-label="Product process stages" aria-orientation="vertical">
+<button class="stage-btn" role="tab" id="stage-01" aria-controls="stage-panel-01" aria-selected="true" tabindex="0"><span><span class="n">01</span>Problem discovery</span><span class="arrow" aria-hidden="true">→</span></button>
+<button class="stage-btn" role="tab" id="stage-02" aria-controls="stage-panel-02" aria-selected="false" tabindex="-1"><span><span class="n">02</span>Research</span><span class="arrow" aria-hidden="true">→</span></button>
+<button class="stage-btn" role="tab" id="stage-03" aria-controls="stage-panel-03" aria-selected="false" tabindex="-1"><span><span class="n">03</span>Prioritisation</span><span class="arrow" aria-hidden="true">→</span></button>
+<button class="stage-btn" role="tab" id="stage-04" aria-controls="stage-panel-04" aria-selected="false" tabindex="-1"><span><span class="n">04</span>Prototype</span><span class="arrow" aria-hidden="true">→</span></button>
+<button class="stage-btn" role="tab" id="stage-05" aria-controls="stage-panel-05" aria-selected="false" tabindex="-1"><span><span class="n">05</span>Execution</span><span class="arrow" aria-hidden="true">→</span></button>
+<button class="stage-btn" role="tab" id="stage-06" aria-controls="stage-panel-06" aria-selected="false" tabindex="-1"><span><span class="n">06</span>Measurement</span><span class="arrow" aria-hidden="true">→</span></button>
   </div>
-</section>
-<section class="dark cta-band" id="contact">
-  <div class="wrap">
-    <p class="kicker">Contact</p>
-    <h2>Let's talk about product.</h2>
-    <p>Happy to talk about product problems, AI tools, and how you think about your users.</p>
-    <div class="links">
-      <a class="btn btn-light" href="mailto:yuvraajjayswal@gmail.com">Email me</a>
-      <a class="btn btn-ghost-dark" href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-ghost-dark" href="resume.html">Resume</a>
-    </div>
+  <div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-01" aria-labelledby="stage-01">
+  <p class="kicker">Stage 01 of 06</p>
+  <p class="question">Where does the time actually go?</p>
+  <p>I start with the people doing the work and the workflow they follow today, before I think about features. Requests usually describe a symptom.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Current-state workflow map</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>Reporting took about an hour. Broken into collect, format, validate and prepare, it became four candidates for automation, not one request.</p></div>
+</div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-02" aria-labelledby="stage-02" hidden>
+  <p class="kicker">Stage 02 of 06</p>
+  <p class="question">What does the workflow depend on?</p>
+  <p>I map the data behind each step and the workarounds people already use. A workaround shows what a tool has to do better.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Data and workflow map</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>For the status overview, managers checked several places by hand every morning. I mapped where each piece of information lived before designing one view.</p></div>
+</div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-03" aria-labelledby="stage-03" hidden>
+  <p class="kicker">Stage 03 of 06</p>
+  <p class="question">What is the smallest version that removes the most friction?</p>
+  <p>I separate what has to work from what can wait, and I say what I'm not building. Each cut is a decision I can defend.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Scoped V1 and a list of non-goals</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>The Taxonomy MVP proved validation on real volume before anything larger was considered.</p></div>
+</div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-04" aria-labelledby="stage-04" hidden>
+  <p class="kicker">Stage 04 of 06</p>
+  <p class="question">Can we test the core loop before building the full product?</p>
+  <p>I build the smallest version that runs on real inputs. A working version surfaces the problems a spec misses.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Working MVP</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>SpendOps was built as a working MVP in 24 hours, so the loop could be tested end to end: an assistant reads and writes real spend data.</p></div>
+</div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-05" aria-labelledby="stage-05" hidden>
+  <p class="kicker">Stage 05 of 06</p>
+  <p class="question">Are the rules, edge cases and definitions clear enough to build?</p>
+  <p>Most of the risk sits in the definitions. I work out the business logic and what each number means before any screens are designed.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Requirements and business logic</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>For pacing and margin, most of the effort went into making sure everyone meant the same thing by each number, before any screen was drawn.</p></div>
+</div>
+<div class="stage-panel" role="tabpanel" id="stage-panel-06" aria-labelledby="stage-06" hidden>
+  <p class="kicker">Stage 06 of 06</p>
+  <p class="question">Did the outcome actually change?</p>
+  <p>Shipping starts the validation. I measure the outcome the product was meant to change, not the number of features added.</p>
+  <div class="detail"><p class="kicker">Artifact</p><p>Outcome measure and follow-up</p></div>
+  <div class="detail"><p class="kicker">In practice</p><p>The Campaign Status Overview was judged by time saved on the daily check: from 45–60 minutes to about 15.</p></div>
+</div>
   </div>
-</section>
+</div>
 
-</main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="resume.html">Resume</a> · © 2026</span>
+</div></section>
+<section class="dark cta-band" id="contact"><div class="wrap">
+  <p class="kicker">Contact</p>
+  <h2>Let's talk about product.</h2>
+  <p>Happy to talk about product problems, AI tools, and how you think about your users.</p>
+  <div class="links">
+    <a class="btn btn-light" href="mailto:yuvraajjayswal@gmail.com">Email me</a>
+    <a class="btn btn-ghost-dark" href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn btn-ghost-dark" href="resume.html">Resume</a>
   </div>
-</footer>
-<script src="script.js" defer></script>
+</div></section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

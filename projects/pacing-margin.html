@@ -18,54 +18,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <p class="kicker">AtomicAds · Product work</p>
-    <h1>Pacing &amp; Margin Module</h1>
-    <p class="lede">Near real-time visibility into campaign pacing, spend and margin against targets.</p>
-    <dl class="meta-row"><div><dt>Company</dt><dd>AtomicAds</dd></div><div><dt>My role</dt><dd>Requirements, business logic and workflows, with engineering</dd></div><div><dt>Outcome</dt><dd>Near real-time visibility into pacing, spend and margin</dd></div></dl>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap case">
-    <aside class="case-toc" aria-label="On this page">
-      <p class="kicker">On this page</p>
-      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
-    </aside>
-    <article class="case-main">
+<section class="dark page-hero"><div class="wrap">
+  <a class="back" href="../projects.html">← All projects</a>
+  <p class="kicker">AtomicAds · Product work</p>
+  <h1>Pacing &amp; Margin Module</h1>
+  <p class="lede">Near real-time visibility into campaign pacing, spend and margin against targets.</p>
+  <dl class="case-facts"><div><dt>Company</dt><dd>AtomicAds</dd></div><div><dt>My role</dt><dd>Requirements, business logic and workflows, with engineering</dd></div><div><dt>Outcome</dt><dd>Near real-time visibility into pacing, spend and margin</dd></div></dl>
+</div></section>
+<section class="paper"><div class="wrap case">
+  <aside class="case-toc" aria-label="On this page"><p class="kicker">On this page</p><a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a></aside>
+  <article class="case-main">
 <section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Campaign performance has to be monitored against targets. Teams needed visibility into how campaigns were pacing, how much was being spent, and what margins looked like.</p></section>
 <section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>The teams responsible for monitoring campaign performance against targets.</li></ul></section>
 <section class="cs-sec reveal" id="context"><h2>Context</h2><p>Pacing and margin are where operational and commercial outcomes meet. A campaign behind pace or eroding margin is much cheaper to correct early than late.</p></section>
 <section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>The numbers had to mean the same thing to everyone, so the definitions came first.</li></ul></section>
 <section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>Product capabilities that give near real-time visibility into campaign pacing, spend and margin against targets.</p></section>
 <section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Understand the logic before the screens.</h3><p>Pacing and margin only help if the numbers mean the same thing to everyone. Most of my effort went into the business logic.</p><p class="tradeoff"><strong>Tradeoff.</strong> It's slower to show something visible.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Near real-time over periodic reporting.</h3><p>The value is in catching drift while there is still time to act on it.</p><p class="tradeoff"><strong>Tradeoff.</strong> The data has to stay fresh, which is harder to keep right.</p></div></div></section>
-<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num">Near real-time</span><span class="metric-label">visibility into pacing, spend and margin</span></li></ul><p class="cs-note">I haven't measured a before-and-after number for this, so I'm not claiming one.</p></section>
-<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>In B2B SaaS, much of the product work is getting the business logic right. A data-driven product is only as good as the shared definitions underneath it.</li></ul></section>
-    </article>
-  </div>
-</section>
-
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><div class="metric-list"><div class="metric"><span class="metric-num">Near real-time</span><span class="metric-label">visibility into pacing, spend and margin</span></div></div><p class="note">I haven't measured a before-and-after number for this, so I'm not claiming one.</p></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul class="learn-list"><li>In B2B SaaS, much of the product work is getting the business logic right. A data-driven product is only as good as the shared definitions underneath it.</li></ul></section>
+  </article>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="../script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

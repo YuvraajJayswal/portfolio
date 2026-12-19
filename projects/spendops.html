@@ -18,62 +18,71 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <p class="kicker">AI build · Flagship</p>
-    <h1>SpendOps</h1>
-    <p class="lede">An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.</p>
-    <dl class="meta-row"><div><dt>Role</dt><dd>Product, scope and delivery, solo</dd></div><div><dt>Status</dt><dd>MVP deployed in 24 hours</dd></div><div><dt>Stack</dt><dd>v0, Vercel, Neon Postgres, GitHub, MCP, Claude</dd></div></dl>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap case">
-    <aside class="case-toc" aria-label="On this page">
-      <p class="kicker">On this page</p>
-      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
-    </aside>
-    <article class="case-main">
+<section class="dark page-hero"><div class="wrap">
+  <a class="back" href="../projects.html">← All projects</a>
+  <p class="kicker">AI build · Flagship</p>
+  <h1>SpendOps</h1>
+  <p class="lede">An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.</p>
+  <dl class="case-facts"><div><dt>Role</dt><dd>Product, scope and delivery, solo</dd></div><div><dt>Status</dt><dd>MVP deployed in 24 hours</dd></div><div><dt>Stack</dt><dd>v0, Vercel, Neon Postgres, GitHub, MCP, Claude</dd></div></dl>
+</div></section>
+<section class="paper"><div class="wrap case">
+  <aside class="case-toc" aria-label="On this page"><p class="kicker">On this page</p><a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a></aside>
+  <article class="case-main">
 <section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Growing startups accumulate SaaS tools (Slack, Figma, Linear, Vercel, HubSpot, PostHog and more) and lose visibility into usage, spend and ownership. The usual answer is another dashboard that someone has to remember to open. Forgotten renewals are quiet, recurring costs.</p></section>
 <section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Startup founders, who want to know what they pay for, when it renews and who owns it.</li><li>Operations teams, who keep the tools in use and the stack under control.</li><li>Finance teams, who need renewals and spend visible before they become a problem.</li></ul></section>
 <section class="cs-sec reveal" id="context"><h2>Context</h2><p>Most spend tools ask a small team to adopt yet another interface, and that is where adoption stalls. If people already work through an AI assistant, the product may not need its own interface at all.</p></section>
 <section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>Solo build, with 24 hours from start to deployed MVP.</li><li>USD only in v1, with no login. Roles are display-only.</li><li>Built on v0 with Vercel and Neon Postgres. The v0 credits ran out mid-build, so the code moved to GitHub.</li></ul></section>
 <section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A web app that stores each startup's subscriptions, plus four actions an assistant can call over MCP: create a subscription, list subscriptions, update one, and get upcoming renewals. The assistant is the interface. SpendOps holds the data and the rules.</p></section>
 <section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>No AI inside the app.</h3><p>Users already work through an AI assistant, so a second chatbot would add a second interface to learn. SpendOps is the system of record, and the user's own Claude connects over MCP.</p><p class="tradeoff"><strong>Tradeoff.</strong> The product only works well through an MCP-capable assistant, and its quality depends on how clearly the tools are defined.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Build software an assistant can operate.</h3><p>The product's job is clean, structured data and clearly defined actions. The tool definitions matter as much as the screens.</p><p class="tradeoff"><strong>Tradeoff.</strong> There is less to look at, so the write-up and the walkthrough have to do more of the explaining.</p></div></div><div class="decision"><span class="decision-n">03</span><div><h3>Cut hard to finish in 24 hours.</h3><p>USD only. No login in v1, and roles are display-only. Flat invoice fields. Two statuses, Active or Cancelled. "Department" became "Team".</p><p class="tradeoff"><strong>Tradeoff.</strong> It isn't ready for several customers or teams with different permissions.</p></div></div><div class="decision"><span class="decision-n">04</span><div><h3>Prove the loop before access control.</h3><p>v1 had one job: show an assistant reading and writing spend data end to end.</p><p class="tradeoff"><strong>Tradeoff.</strong> Security and integrations are a known gap, and they come next.</p></div></div></section>
-<section class="cs-sec reveal" id="screens"><h2>Screens and interaction</h2><p>There is no dashboard to show, because the assistant is the interface. This is how a typical question flows through the system.</p>
-<ul class="seq">
-  <li><b>You</b><span>What renews in the next 30 days, and who owns it?</span></li>
-  <li><b>Claude</b><span>Calls get_upcoming_renewals on SpendOps over MCP.</span></li>
-  <li><b>SpendOps</b><span>Returns each subscription due, with its cost, renewal date and owner.</span></li>
-  <li><b>Claude</b><span>Summarises what's due, and flags anything nobody owns.</span></li>
-</ul>
-<p class="cs-note">An illustrative example of the interaction, not a screenshot.</p></section>
-<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num"><span data-count="24" data-suffix=" hrs">24 hrs</span></span><span class="metric-label">from build start to deployed MVP</span></li><li class="metric"><span class="metric-num"><span data-count="4">4</span></span><span class="metric-label">actions the assistant can call over MCP</span></li><li class="metric"><span class="metric-num">1</span><span class="metric-label">end-to-end loop proven: an assistant reads and writes real spend data</span></li></ul><p class="cs-note">This is a proof of concept, not a product with users. I haven't claimed any usage numbers.</p></section>
-<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>When the assistant is the interface, the quality of the tool definitions matters as much as the screens.</li><li>Cutting scope was the main product decision. Each cut was a choice about what v1 needed to prove.</li><li>Be honest about status. A proof of concept is not a product with users.</li></ul></section>
-    </article>
-  </div>
+<section class="cs-sec reveal" id="screens"><h2>Screens and interaction</h2><p>Each tab is one request an assistant can make to SpendOps. The tool names are real; the data and the argument shapes are simplified.</p>
+<div class="demo" data-tabs>
+<div class="demo-bar" role="tablist" aria-label="Example requests"><button role="tab" id="demo-d0" aria-controls="demo-panel-d0" aria-selected="true" tabindex="0">Renewals in 30 days</button><button role="tab" id="demo-d1" aria-controls="demo-panel-d1" aria-selected="false" tabindex="-1">List a team's subscriptions</button><button role="tab" id="demo-d2" aria-controls="demo-panel-d2" aria-selected="false" tabindex="-1">Assign an owner</button><button role="tab" id="demo-d3" aria-controls="demo-panel-d3" aria-selected="false" tabindex="-1">Add a new subscription</button></div>
+<div class="demo-body" role="tabpanel" id="demo-panel-d0" aria-labelledby="demo-d0">
+  <p class="demo-call">spendops.get_upcoming_renewals({ "window_days": 30 })</p>
+  <p class="demo-answer">Two renewals fall inside 30 days. One has no owner, so it is the one to fix first.</p>
+  <div class="demo-rows"><div class="demo-row"><span>Design tool</span><span>Renews in 12 days</span><span>Owner: Marketing</span></div><div class="demo-row"><span>Analytics tool</span><span>Renews in 27 days</span><span>No owner</span></div></div>
+</div>
+<div class="demo-body" role="tabpanel" id="demo-panel-d1" aria-labelledby="demo-d1" hidden>
+  <p class="demo-call">spendops.list_subscriptions({ "team": "Engineering" })</p>
+  <p class="demo-answer">Four active subscriptions for Engineering. Two have no named owner.</p>
+  <div class="demo-rows"><div class="demo-row"><span>Project tracker</span><span>Active</span><span>Owner: Priya</span></div><div class="demo-row"><span>Code hosting</span><span>Active</span><span>No owner</span></div><div class="demo-row"><span>Error monitoring</span><span>Active</span><span>Owner: Sam</span></div><div class="demo-row"><span>Feature flags</span><span>Active</span><span>No owner</span></div></div>
+</div>
+<div class="demo-body" role="tabpanel" id="demo-panel-d2" aria-labelledby="demo-d2" hidden>
+  <p class="demo-call">spendops.update_subscription({ "name": "Feature flags", "owner": "Sam" })</p>
+  <p class="demo-answer">Owner set. The subscription now shows up under Sam in the team view.</p>
+  <div class="demo-rows"><div class="demo-row"><span>Feature flags</span><span>Updated</span><span>Owner: Sam</span></div></div>
+</div>
+<div class="demo-body" role="tabpanel" id="demo-panel-d3" aria-labelledby="demo-d3" hidden>
+  <p class="demo-call">spendops.create_subscription({ "name": "Survey tool", "team": "Product", "renews": "2027-03-01" })</p>
+  <p class="demo-answer">Subscription added with its renewal date, so it appears in the next renewal check.</p>
+  <div class="demo-rows"><div class="demo-row"><span>Survey tool</span><span>Created</span><span>Renews 1 Mar 2027</span></div></div>
+</div>
+<p class="demo-foot">Illustrative sample data, not real customer records.</p>
+</div>
 </section>
-
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><div class="metric-list"><div class="metric"><span class="metric-num"><span data-count="24" data-suffix=" hrs">24 hrs</span></span><span class="metric-label">from build start to deployed MVP</span></div><div class="metric"><span class="metric-num"><span data-count="4">4</span></span><span class="metric-label">actions the assistant can call over MCP</span></div><div class="metric"><span class="metric-num">1</span><span class="metric-label">end-to-end loop proven: an assistant reads and writes real spend data</span></div></div><p class="note">This is a proof of concept, not a product with users. I haven't claimed any usage numbers.</p></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul class="learn-list"><li>When the assistant is the interface, the quality of the tool definitions matters as much as the screens.</li><li>Cutting scope was the main product decision. Each cut was a choice about what v1 needed to prove.</li><li>Be honest about status. A proof of concept is not a product with users.</li></ul></section>
+  </article>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="../script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

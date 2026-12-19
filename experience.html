@@ -18,106 +18,78 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="index.html">Home</a><a href="experience.html" aria-current="page">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="index.html">Home</a><a href="experience.html" aria-current="page">Experience</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="resume.html">Resume</a><a href="contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <p class="kicker">Experience</p>
-    <h1>Product stories, not job titles.</h1>
-    <p class="lede">For each role: the context, what I owned, the decisions I made, and what changed.</p>
-    
+<section class="dark page-hero"><div class="wrap">
+  <p class="kicker">Experience</p>
+  <h1>Product stories, not job titles.</h1>
+  <p class="lede">For each role: the context, what I owned, the decisions I made, and what changed.</p>
+</div></section>
+<section class="section paper"><div class="wrap">
+<article class="exp reveal">
+  <header class="exp-head">
+    <div><h2>Associate Product Manager</h2><p>B2B talent-sourcing platform</p></div>
+    <span class="period">Jun 2026 – Present</span>
+  </header>
+  <div class="exp-body">
+    <dl class="story">
+      <div><dt>Context</dt><dd>A talent-sourcing product built on very large professional datasets. Dashboards there have to stay fast and readable, and the underlying choices are hard to reverse once built.</dd></div>
+      <div><dt>My role</dt><dd>Product decisions on data-heavy product surfaces, working closely with engineering to ship and refine them.</dd></div>
+      <div><dt>Actions</dt><dd><ul><li>Owned the product decisions on the dashboard surfaces, from requirements to release.</li><li>Wrote the recommendation for the team, with the reasoning written down.</li></ul></dd></div>
+      <div><dt>Impact</dt><dd><p>A decision the team can build on, made against clear criteria rather than the first option that looked good.</p></dd></div>
+    </dl>
   </div>
-</section>
-
-<section class="section paper">
-  <div class="wrap">
-    <article class="exp reveal">
-  <div class="exp-meta">
-    <h2>Associate Product Manager</h2>
-    <p>B2B talent-sourcing platform</p>
-    <p class="period">Jun 2026 – Present</p>
-  </div>
-  <dl class="story">
-    <div>
-      <dt>Context</dt>
-      <dd>A talent-sourcing product built on very large professional datasets. Dashboards there have to stay fast and readable, and the underlying choices are hard to reverse once built.</dd>
-    </div>
-    <div>
-      <dt>My role</dt>
-      <dd>Product decisions on data-heavy product surfaces, working closely with engineering to ship and refine them.</dd>
-    </div>
-    <div>
-      <dt>Actions</dt>
-      <dd><ul>
-        <li>Owned the product decisions on the dashboard surfaces, from requirements to release.</li>
-        <li>Wrote the recommendation for the team, with the reasoning written down.</li>
-      </ul></dd>
-    </div>
-    <div class="impact-cell">
-      <dt>Impact</dt>
-      <dd>A decision the team can build on, made against clear criteria rather than the first library that looked good.</dd>
-    </div>
-  </dl>
 </article>
-
-    <article class="exp reveal">
-  <div class="exp-meta">
-    <h2>Product Analyst</h2>
-    <p>AtomicAds · AI-enabled campaign management platform</p>
-    <p class="period">Previous role</p>
+<article class="exp reveal">
+  <header class="exp-head">
+    <div><h2>Product Analyst</h2><p>AtomicAds · AI-enabled campaign management platform</p></div>
+    <span class="period">Previous role</span>
+  </header>
+  <div class="exp-body">
+    <dl class="story">
+      <div><dt>Context</dt><dd>Campaign teams relied on manual work: hour-long reports, weeks of naming checks, and a daily round of status checks across several places.</dd></div>
+      <div><dt>My role</dt><dd>I took manual, internal workflows from spotting the bottleneck through to iteration, working with engineering on requirements and the build.</dd></div>
+      <div><dt>Actions</dt><dd><ul><li>Automated the reporting workflow end to end, with a standard format.</li><li>Built a naming validator that checks campaign names against defined rules.</li><li>Brought campaign status into one overview.</li><li>Defined the business logic and requirements for pacing, spend and margin.</li></ul></dd></div>
+      <div><dt>Impact</dt><dd><ul><li>Report time from about 1 hour to under 30 seconds, at 500+ reports a month.</li><li>Naming checks from weeks to minutes, across 1,000+ names.</li><li>Manager daily check from 45–60 minutes to about 15.</li></ul></dd></div>
+    </dl>
   </div>
-  <dl class="story">
-    <div>
-      <dt>Context</dt>
-      <dd>Campaign teams relied on manual work: hour-long reports, weeks of naming checks, and a daily round of status checks across several places.</dd>
-    </div>
-    <div>
-      <dt>My role</dt>
-      <dd>I took manual, internal workflows from spotting the bottleneck through to iteration, working with engineering on requirements and the build.</dd>
-    </div>
-    <div>
-      <dt>Actions</dt>
-      <dd><ul>
-        <li>Automated the reporting workflow end to end, with a standard format.</li>
-        <li>Built a naming validator that checks campaign names against defined rules.</li>
-        <li>Brought campaign status into one overview.</li>
-        <li>Defined the business logic and requirements for pacing, spend and margin.</li>
-      </ul></dd>
-    </div>
-    <div class="impact-cell">
-      <dt>Impact</dt>
-      <dd><ul>
-        <li>Report time from about 1 hour to under 30 seconds, at 500+ reports a month.</li>
-        <li>Naming checks from weeks to minutes, across 1,000+ names.</li>
-        <li>Manager daily check from 45–60 minutes to about 15.</li>
-      </ul></dd>
-    </div>
-  </dl>
-  <p class="cs-note" style="margin-top:20px !important">Before that, I started as a data science intern, then moved into product through analytics work.</p>
 </article>
-
-    <p style="margin-top:40px"><a class="more" href="projects.html">See the case studies →</a></p>
+<p class="muted" style="margin-top:-8px">Before that, I started as a data science intern, then moved into product through analytics work.</p>
+</div></section>
+<section class="section tint"><div class="wrap">
+<div class="section-head reveal">
+  <div><p class="kicker">Education</p><h2>Academic background.</h2></div>
+  
+</div>
+<div class="grid grid-2"><div class="card reveal"><p class="card-cat">Master's</p><h3>Business Analytics</h3></div><div class="card reveal"><p class="card-cat">Bachelor's</p><h3>Finance</h3></div></div>
+</div></section>
+<section class="dark cta-band" id="contact"><div class="wrap">
+  <p class="kicker">Contact</p>
+  <h2>Let's talk about product.</h2>
+  <p>Happy to talk about product problems, AI tools, and how you think about your users.</p>
+  <div class="links">
+    <a class="btn btn-light" href="mailto:yuvraajjayswal@gmail.com">Email me</a>
+    <a class="btn btn-ghost-dark" href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn btn-ghost-dark" href="resume.html">Resume</a>
   </div>
-</section>
-
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

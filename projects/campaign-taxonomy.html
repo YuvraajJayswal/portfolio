@@ -18,54 +18,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <p class="kicker">AtomicAds · Product work</p>
-    <h1>Campaign Taxonomy MVP</h1>
-    <p class="lede">Weeks of manual naming checks became a validation that runs in minutes.</p>
-    <dl class="meta-row"><div><dt>Company</dt><dd>AtomicAds</dd></div><div><dt>My role</dt><dd>Validation logic and requirements, worked with the technical team</dd></div><div><dt>Outcome</dt><dd>1,000+ names validated, weeks → minutes</dd></div></dl>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap case">
-    <aside class="case-toc" aria-label="On this page">
-      <p class="kicker">On this page</p>
-      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
-    </aside>
-    <article class="case-main">
+<section class="dark page-hero"><div class="wrap">
+  <a class="back" href="../projects.html">← All projects</a>
+  <p class="kicker">AtomicAds · Product work</p>
+  <h1>Campaign Taxonomy MVP</h1>
+  <p class="lede">Weeks of manual naming checks became a validation that runs in minutes.</p>
+  <dl class="case-facts"><div><dt>Company</dt><dd>AtomicAds</dd></div><div><dt>My role</dt><dd>Validation logic and requirements, worked with the technical team</dd></div><div><dt>Outcome</dt><dd>1,000+ names validated, weeks → minutes</dd></div></dl>
+</div></section>
+<section class="paper"><div class="wrap case">
+  <aside class="case-toc" aria-label="On this page"><p class="kicker">On this page</p><a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a></aside>
+  <article class="case-main">
 <section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Campaign names and categories were inconsistent. Checking them by hand was slow with large volumes, and the results varied from person to person.</p></section>
 <section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>The teams who name and manage campaigns.</li><li>Anyone analysing performance across campaigns.</li></ul></section>
 <section class="cs-sec reveal" id="context"><h2>Context</h2><p>Campaign names carry the structure that analysis depends on. When naming is inconsistent, data is harder to group, compare and trust, so a naming problem quietly becomes a reporting problem.</p></section>
 <section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>The team had to agree on the rules before anything could be checked.</li><li>The first version had to prove itself on real volume.</li></ul></section>
 <section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A taxonomy validation tool that checks campaign names against the defined rules and flags the ones that don't conform.</p></section>
 <section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Encode the rules in the product.</h3><p>The system applies the same rules every time, instead of relying on people to remember the convention.</p><p class="tradeoff"><strong>Tradeoff.</strong> Rules need an owner when they change.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>MVP first.</h3><p>I scoped a first version that proved the validation on real volume before anything larger.</p><p class="tradeoff"><strong>Tradeoff.</strong> No checks at the point of creation yet.</p></div></div></section>
-<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num"><span data-count="1000" data-suffix="+">1,000+</span></span><span class="metric-label">campaign names validated</span></li><li class="metric"><span class="metric-num">Weeks → minutes</span><span class="metric-label">for a naming check</span></li></ul></section>
-<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>Data quality is a product problem.</li><li>The hard part was agreeing on the rules, more than building the check.</li></ul></section>
-    </article>
-  </div>
-</section>
-
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><div class="metric-list"><div class="metric"><span class="metric-num"><span data-count="1000" data-suffix="+">1,000+</span></span><span class="metric-label">campaign names validated</span></div><div class="metric"><span class="metric-num">Weeks → minutes</span><span class="metric-label">for a naming check</span></div></div></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul class="learn-list"><li>Data quality is a product problem.</li><li>The hard part was agreeing on the rules, more than building the check.</li></ul></section>
+  </article>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="../script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>

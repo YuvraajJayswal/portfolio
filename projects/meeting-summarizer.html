@@ -18,54 +18,45 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
 
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
-  </div>
-</header>
+<header class="site-header"><div class="header-inner">
+  <a class="brand" href="../index.html">Yash Jaiswal</a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+</div></header>
 <main id="main">
-<section class="dark page-hero">
-  <div class="wrap">
-    <a class="back" href="../projects.html">← All projects</a>
-    <p class="kicker">AI workflow tool · Built</p>
-    <h1>Meeting Summarizer</h1>
-    <p class="lede">Meetings in, decisions and action items out.</p>
-    <dl class="meta-row"><div><dt>Status</dt><dd>Built</dd></div><div><dt>Built with</dt><dd>LLM summarisation, information extraction, workflow automation</dd></div><div><dt>Focus</dt><dd>Information loss in knowledge work</dd></div></dl>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap case">
-    <aside class="case-toc" aria-label="On this page">
-      <p class="kicker">On this page</p>
-      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
-    </aside>
-    <article class="case-main">
+<section class="dark page-hero"><div class="wrap">
+  <a class="back" href="../projects.html">← All projects</a>
+  <p class="kicker">AI workflow tool · Built</p>
+  <h1>Meeting Summarizer</h1>
+  <p class="lede">Meetings in, decisions and action items out.</p>
+  <dl class="case-facts"><div><dt>Status</dt><dd>Built</dd></div><div><dt>Built with</dt><dd>LLM summarisation, information extraction, workflow automation</dd></div><div><dt>Focus</dt><dd>Information loss in knowledge work</dd></div></dl>
+</div></section>
+<section class="paper"><div class="wrap case">
+  <aside class="case-toc" aria-label="On this page"><p class="kicker">On this page</p><a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a></aside>
+  <article class="case-main">
 <section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Teams spend a lot of time in meetings, but the decisions and action items often get lost. A decision nobody recorded gets re-argued. An action nobody captured doesn't get done.</p></section>
 <section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Teams that meet regularly.</li><li>The people who depend on what was decided but weren't in the room.</li></ul></section>
 <section class="cs-sec reveal" id="context"><h2>Context</h2><p>A summary tells you what was discussed. People need to know what was decided, who owns what, and what happens next.</p></section>
 <section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>The output has to be easy to check, so people can trust the list of decisions.</li><li>It has to stay short enough to read in a minute.</li></ul></section>
 <section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A workflow that turns a meeting conversation into a summary, key decisions, action items and follow-ups, in one consistent structure.</p></section>
 <section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Structured output over one paragraph.</h3><p>Decisions, actions and follow-ups get their own sections. They're easier to use and easier to check.</p><p class="tradeoff"><strong>Tradeoff.</strong> Some of the flow of the meeting doesn't survive.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Extraction over compression.</h3><p>The aim is to keep what matters, not to make the transcript shorter.</p><p class="tradeoff"><strong>Tradeoff.</strong> Some items get kept that a person would have skipped.</p></div></div></section>
-<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num">Built</span><span class="metric-label">working workflow. Time saved not yet measured.</span></li></ul></section>
-<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>The useful question isn't "can an LLM summarise this?" It's "what would someone who missed the meeting need to know?"</li></ul></section>
-    </article>
-  </div>
-</section>
-
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><div class="metric-list"><div class="metric"><span class="metric-num">Built</span><span class="metric-label">working workflow. Time saved not yet measured.</span></div></div></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul class="learn-list"><li>The useful question isn't "can an LLM summarise this?" It's "what would someone who missed the meeting need to know?"</li></ul></section>
+  </article>
+</div></section>
 </main>
-<footer class="site-footer">
-  <div class="wrap">
-    <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
-  </div>
-</footer>
-<script src="../script.js" defer></script>
+<footer class="site-footer"><div class="wrap">
+  <span>Yash Jaiswal · Product Manager · Mumbai</span>
+  <span><a href="mailto:yuvraajjayswal@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+</div></footer>
+<script src="../assets/js/main.js" defer></script>
 </body>
 </html>
