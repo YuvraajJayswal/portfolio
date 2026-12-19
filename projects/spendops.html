@@ -1,94 +1,80 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SpendOps · Yash Jaiswal</title>
-  <meta name="description" content="SpendOps: an MCP-native spend management product for startups, with no AI inside it. Built and deployed in 24 hours by Yash Jaiswal.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendOps · Yash Jaiswal</title>
+<meta name="description" content="SpendOps: An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.">
+<link rel="canonical" href="https://yuvraajjayswal.github.io/portfolio/projects/spendops.html">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="author" content="Yash Jaiswal">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yash Jaiswal">
+<meta property="og:title" content="SpendOps · Yash Jaiswal">
+<meta property="og:description" content="SpendOps: An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.">
+<meta property="og:url" content="https://yuvraajjayswal.github.io/portfolio/projects/spendops.html">
+<meta name="twitter:card" content="summary">
+<meta name="view-transition" content="same-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+
 </head>
 <body>
-
-  <header class="site-header">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
     <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <nav>
-      <a href="../ai-builds.html" aria-current="page">AI builds</a>
-      <a href="../about.html">About</a>
-      <a href="../work.html">Work</a>
-      <a href="../index.html#contact">Contact</a>
-    </nav>
-  </header>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="dark page-hero">
+  <div class="wrap">
+    <a class="back" href="../projects.html">← All projects</a>
+    <p class="kicker">AI build · Flagship</p>
+    <h1>SpendOps</h1>
+    <p class="lede">An AI assistant helping startups understand and optimise SaaS spending. The product has no AI inside it. The user's own Claude runs it.</p>
+    <dl class="meta-row"><div><dt>Role</dt><dd>Product, scope and delivery, solo</dd></div><div><dt>Status</dt><dd>MVP deployed in 24 hours</dd></div><div><dt>Stack</dt><dd>v0, Vercel, Neon Postgres, GitHub, MCP, Claude</dd></div></dl>
+  </div>
+</section>
+<section class="paper">
+  <div class="wrap case">
+    <aside class="case-toc" aria-label="On this page">
+      <p class="kicker">On this page</p>
+      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a><a href="#roadmap">Future roadmap</a>
+    </aside>
+    <article class="case-main">
+<section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Growing startups accumulate SaaS tools (Slack, Figma, Linear, Vercel, HubSpot, PostHog and more) and lose visibility into usage, spend and ownership. The usual answer is another dashboard that someone has to remember to open. Forgotten renewals are quiet, recurring costs.</p></section>
+<section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Startup founders, who want to know what they pay for, when it renews and who owns it.</li><li>Operations teams, who keep the tools in use and the stack under control.</li><li>Finance teams, who need renewals and spend visible before they become a problem.</li></ul></section>
+<section class="cs-sec reveal" id="context"><h2>Context</h2><p>Most spend tools ask a small team to adopt yet another interface, and that is where adoption stalls. If people already work through an AI assistant, the product may not need its own interface at all.</p></section>
+<section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>Solo build, with 24 hours from start to deployed MVP.</li><li>USD only in v1, with no login. Roles are display-only.</li><li>Built on v0 with Vercel and Neon Postgres. The v0 credits ran out mid-build, so the code moved to GitHub.</li></ul></section>
+<section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A web app that stores each startup's subscriptions, plus four actions an assistant can call over MCP: create a subscription, list subscriptions, update one, and get upcoming renewals. The assistant is the interface. SpendOps holds the data and the rules.</p></section>
+<section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>No AI inside the app.</h3><p>Users already work through an AI assistant, so a second chatbot would add a second interface to learn. SpendOps is the system of record, and the user's own Claude connects over MCP.</p><p class="tradeoff"><strong>Tradeoff.</strong> The product only works well through an MCP-capable assistant, and its quality depends on how clearly the tools are defined.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Build software an assistant can operate.</h3><p>The product's job is clean, structured data and clearly defined actions. The tool definitions matter as much as the screens.</p><p class="tradeoff"><strong>Tradeoff.</strong> There is less to look at, so the write-up and the walkthrough have to do more of the explaining.</p></div></div><div class="decision"><span class="decision-n">03</span><div><h3>Cut hard to finish in 24 hours.</h3><p>USD only. No login in v1, and roles are display-only. Flat invoice fields. Two statuses, Active or Cancelled. "Department" became "Team".</p><p class="tradeoff"><strong>Tradeoff.</strong> It isn't ready for several customers or teams with different permissions.</p></div></div><div class="decision"><span class="decision-n">04</span><div><h3>Prove the loop before access control.</h3><p>v1 had one job: show an assistant reading and writing spend data end to end.</p><p class="tradeoff"><strong>Tradeoff.</strong> Security and integrations are a known gap, and they come next.</p></div></div></section>
+<section class="cs-sec reveal" id="screens"><h2>Screens and interaction</h2><p>There is no dashboard to show, because the assistant is the interface. This is how a typical question flows through the system.</p>
+<ul class="seq">
+  <li><b>You</b><span>What renews in the next 30 days, and who owns it?</span></li>
+  <li><b>Claude</b><span>Calls get_upcoming_renewals on SpendOps over MCP.</span></li>
+  <li><b>SpendOps</b><span>Returns each subscription due, with its cost, renewal date and owner.</span></li>
+  <li><b>Claude</b><span>Summarises what's due, and flags anything nobody owns.</span></li>
+</ul>
+<p class="cs-note">An illustrative example of the interaction, not a screenshot.</p></section>
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num"><span data-count="24" data-suffix=" hrs">24 hrs</span></span><span class="metric-label">from build start to deployed MVP</span></li><li class="metric"><span class="metric-num"><span data-count="4">4</span></span><span class="metric-label">actions the assistant can call over MCP</span></li><li class="metric"><span class="metric-num">1</span><span class="metric-label">end-to-end loop proven: an assistant reads and writes real spend data</span></li></ul><p class="cs-note">This is a proof of concept, not a product with users. I haven't claimed any usage numbers.</p></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>When the assistant is the interface, the quality of the tool definitions matters as much as the screens.</li><li>Cutting scope was the main product decision. Each cut was a choice about what v1 needed to prove.</li><li>Be honest about status. A proof of concept is not a product with users.</li></ul></section>
+<section class="cs-sec reveal" id="roadmap"><h2>Future roadmap</h2><ul><li>Pull usage and spend context from the connected tools, so the assistant can analyse real usage and suggest actions.</li><li>Authentication and roles.</li><li>Multi-currency support.</li></ul></section>
+    </article>
+  </div>
+</section>
 
-  <main>
-
-    <section class="wrap page-hero">
-      <a class="back" href="../ai-builds.html">← AI builds</a>
-      <p class="pill">Built and deployed · Flagship</p>
-      <h1>SpendOps</h1>
-      <p class="lede">A spend tool with no AI inside it, built to be run by the AI you already use.</p>
-      <dl class="facts">
-        <div>
-          <dt>Role</dt>
-          <dd>Product, scope and delivery, solo</dd>
-        </div>
-        <div>
-          <dt>Status</dt>
-          <dd>MVP built and deployed in 24 hours</dd>
-        </div>
-        <div>
-          <dt>Stack</dt>
-          <dd>v0, Vercel, Neon Postgres, GitHub, MCP, Claude</dd>
-        </div>
-      </dl>
-    </section>
-
-    <div class="wrap">
-      <div class="prose">
-
-        <h2>The problem</h2>
-        <p>Startups run on many SaaS tools, and renewals, costs and owners get lost across them. Forgotten renewals are quiet, recurring costs. The usual answer is another dashboard that someone has to remember to open, and most spend tools ask a small team to adopt yet another interface. That is where adoption usually stalls.</p>
-
-        <h2>Who it's for</h2>
-        <p>Founders and operators at startups who need to know what they pay for, when it renews, and who owns it.</p>
-
-        <h2>The question I started with</h2>
-        <p>If people already work through an AI assistant, does the product need its own interface at all? I turned the question around. Instead of building an assistant into the software, I built software that an assistant can operate.</p>
-
-        <h2>What I decided</h2>
-        <p>There is no AI inside the app. A founder's own Claude connects through MCP, and SpendOps is the system of record it reads and writes. There is no built-in chatbot and no vendor-owned agent.</p>
-        <p>I cut hard to finish in 24 hours. The app is USD only, has no login in v1 (roles are display-only), and uses flat invoice fields on each subscription. Each subscription has two statuses, Active or Cancelled. I renamed "Department" to "Team." Access control and integrations were left for later. The goal of v1 was to prove the loop works.</p>
-
-        <h2>What it does</h2>
-        <p>It is a web app that stores a startup's subscriptions, plus four actions the assistant can call: create a subscription, list subscriptions, update one, and get upcoming renewals. A founder can ask their own Claude what is due next month and get an answer from real data.</p>
-
-        <h2>How I worked</h2>
-        <p>I used ChatGPT as a product-thinking partner for the PRD, scope and UX. I used Claude as technical lead for review, code, debugging and deployment. I built the app in v0, deployed it on Vercel with a Neon Postgres database, and moved the code to GitHub when my v0 credits ran out. The scope decisions were mine.</p>
-
-        <h2>What I took away</h2>
-        <p>When the assistant is the interface, the product's job is clean, structured data and clearly defined actions. The quality of the tool definitions matters as much as the screens.</p>
-
-        <h2>Impact</h2>
-        <p>A working, deployed MVP that shows the full loop: an assistant reading and writing spend data through MCP. It is a proof of concept, not a product with users, and I'm presenting it as one.</p>
-
-        <h2>Future improvements</h2>
-        <p>Pull usage and spend context from the connected tools, so the assistant can analyse real SaaS usage and suggest actions. Then add authentication and roles, and multi-currency support.</p>
-
-        <div class="takeaway-box">
-          <p><strong>A note on status:</strong> this is a proof of concept, not a product with users. I'm presenting it as one, and I haven't claimed any usage numbers.</p>
-        </div>
-
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="site-footer">
+</main>
+<footer class="site-footer">
+  <div class="wrap">
     <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span>© 2026</span>
-  </footer>
-
+    <span><a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+  </div>
+</footer>
+<script src="../script.js" defer></script>
 </body>
 </html>

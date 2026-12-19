@@ -1,93 +1,72 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Campaign Taxonomy MVP · Yash Jaiswal</title>
-  <meta name="description" content="Campaign Taxonomy MVP at AtomicAds: campaign naming rules turned into a validation tool, taking weeks of manual checks down to minutes.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campaign Taxonomy MVP · Yash Jaiswal</title>
+<meta name="description" content="Campaign Taxonomy MVP: Weeks of manual naming checks became a validation that runs in minutes.">
+<link rel="canonical" href="https://yuvraajjayswal.github.io/portfolio/projects/campaign-taxonomy.html">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="author" content="Yash Jaiswal">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yash Jaiswal">
+<meta property="og:title" content="Campaign Taxonomy MVP · Yash Jaiswal">
+<meta property="og:description" content="Campaign Taxonomy MVP: Weeks of manual naming checks became a validation that runs in minutes.">
+<meta property="og:url" content="https://yuvraajjayswal.github.io/portfolio/projects/campaign-taxonomy.html">
+<meta name="twitter:card" content="summary">
+<meta name="view-transition" content="same-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+
 </head>
 <body>
-
-  <header class="site-header">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
     <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <nav>
-      <a href="../ai-builds.html">AI builds</a>
-      <a href="../about.html">About</a>
-      <a href="../work.html" aria-current="page">Work</a>
-      <a href="../index.html#contact">Contact</a>
-    </nav>
-  </header>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="dark page-hero">
+  <div class="wrap">
+    <a class="back" href="../projects.html">← All projects</a>
+    <p class="kicker">AtomicAds · Product work</p>
+    <h1>Campaign Taxonomy MVP</h1>
+    <p class="lede">Weeks of manual naming checks became a validation that runs in minutes.</p>
+    <dl class="meta-row"><div><dt>Company</dt><dd>AtomicAds</dd></div><div><dt>My role</dt><dd>Validation logic and requirements, worked with the technical team</dd></div><div><dt>Outcome</dt><dd>1,000+ names validated, weeks → minutes</dd></div></dl>
+  </div>
+</section>
+<section class="paper">
+  <div class="wrap case">
+    <aside class="case-toc" aria-label="On this page">
+      <p class="kicker">On this page</p>
+      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a><a href="#roadmap">Future roadmap</a>
+    </aside>
+    <article class="case-main">
+<section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Campaign names and categories were inconsistent. Checking them by hand was slow with large volumes, and the results varied from person to person.</p></section>
+<section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>The teams who name and manage campaigns.</li><li>Anyone analysing performance across campaigns.</li></ul></section>
+<section class="cs-sec reveal" id="context"><h2>Context</h2><p>Campaign names carry the structure that analysis depends on. When naming is inconsistent, data is harder to group, compare and trust, so a naming problem quietly becomes a reporting problem.</p></section>
+<section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>The team had to agree on the rules before anything could be checked.</li><li>The first version had to prove itself on real volume.</li></ul></section>
+<section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A taxonomy validation tool that checks campaign names against the defined rules and flags the ones that don't conform.</p></section>
+<section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Encode the rules in the product.</h3><p>The system applies the same rules every time, instead of relying on people to remember the convention.</p><p class="tradeoff"><strong>Tradeoff.</strong> Rules need an owner when they change.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>MVP first.</h3><p>I scoped a first version that proved the validation on real volume before anything larger.</p><p class="tradeoff"><strong>Tradeoff.</strong> No checks at the point of creation yet.</p></div></div></section>
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num"><span data-count="1000" data-suffix="+">1,000+</span></span><span class="metric-label">campaign names validated</span></li><li class="metric"><span class="metric-num">Weeks → minutes</span><span class="metric-label">for a naming check</span></li></ul></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>Data quality is a product problem.</li><li>The hard part was agreeing on the rules, more than building the check.</li></ul></section>
+<section class="cs-sec reveal" id="roadmap"><h2>Future roadmap</h2><ul><li>Prevent non-conforming names at creation, not only flag them afterwards.</li></ul></section>
+    </article>
+  </div>
+</section>
 
-  <main>
-
-    <section class="wrap page-hero">
-      <a class="back" href="../work.html">← Work</a>
-      <p class="pill muted">AtomicAds</p>
-      <h1>Campaign Taxonomy MVP</h1>
-      <p class="lede">Weeks of manual naming checks became a validation that runs in minutes.</p>
-      <dl class="facts">
-        <div>
-          <dt>Company</dt>
-          <dd>AtomicAds</dd>
-        </div>
-        <div>
-          <dt>My role</dt>
-          <dd>Defined the validation logic and requirements, and worked with the technical team</dd>
-        </div>
-        <div>
-          <dt>Outcome</dt>
-          <dd>1,000+ campaign names validated. Weeks → minutes.</dd>
-        </div>
-      </dl>
-    </section>
-
-    <div class="wrap">
-      <div class="prose">
-
-        <h2>The problem</h2>
-        <p>Campaign names and categories were inconsistent. With large volumes of campaign data, checking them by hand was slow, and the results varied from person to person.</p>
-
-        <h2>Why it mattered</h2>
-        <p>Campaign names carry the structure that analysis depends on. When naming is inconsistent, data is harder to group, compare and trust. A naming problem quietly becomes a reporting and analysis problem.</p>
-
-        <h2>Who it was for</h2>
-        <p>The teams who name and manage campaigns, and anyone analysing performance across them.</p>
-
-        <h2>How I approached it</h2>
-        <p>I started by understanding the naming patterns already in use. From those I defined the validation logic, translated the business rules into product requirements, and worked with the technical team to build it.</p>
-
-        <h2>Decisions and tradeoffs</h2>
-        <p><strong>Encode the rules in the product.</strong> Instead of relying on people to remember a convention, the system checks names against defined rules and applies them the same way every time.</p>
-        <p><strong>MVP first.</strong> I scoped a first version that proved the validation worked on real volume before anything larger was built.</p>
-
-        <h2>What I built</h2>
-        <p>A taxonomy validation tool that checks campaign names against the defined rules and flags the ones that don't conform.</p>
-
-        <h2>Execution</h2>
-        <p>Define the rules, turn them into requirements, build with the technical team, and run the check across the full set of campaign names.</p>
-
-        <h2>Impact</h2>
-        <p>1,000+ campaign names validated. A process that took weeks now takes minutes. There is also a consistent standard for campaign naming, which makes downstream analysis easier.</p>
-
-        <h2>What I learned</h2>
-        <p>Data quality is a product problem. Once the rules were explicit, a messy operational process became a system that scales. The hard part was agreeing on the rules, more than building the check.</p>
-
-        <h2>What's next</h2>
-        <p>Move from validating names after the fact to preventing non-conforming names at the point of creation.</p>
-
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="site-footer">
+</main>
+<footer class="site-footer">
+  <div class="wrap">
     <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span>© 2026</span>
-  </footer>
-
+    <span><a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+  </div>
+</footer>
+<script src="../script.js" defer></script>
 </body>
 </html>

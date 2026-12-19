@@ -1,103 +1,74 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Reporting Module · Yash Jaiswal</title>
-  <meta name="description" content="Reporting Module at AtomicAds: how a one-hour manual reporting routine became a 30-second workflow, across 500+ reports a month.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporting Module · Yash Jaiswal</title>
+<meta name="description" content="Reporting Module: I turned a one-hour manual reporting routine into a 30-second workflow.">
+<link rel="canonical" href="https://yuvraajjayswal.github.io/portfolio/projects/reporting-module.html">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="author" content="Yash Jaiswal">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yash Jaiswal">
+<meta property="og:title" content="Reporting Module · Yash Jaiswal">
+<meta property="og:description" content="Reporting Module: I turned a one-hour manual reporting routine into a 30-second workflow.">
+<meta property="og:url" content="https://yuvraajjayswal.github.io/portfolio/projects/reporting-module.html">
+<meta name="twitter:card" content="summary">
+<meta name="view-transition" content="same-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+
 </head>
 <body>
-
-  <header class="site-header">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
     <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <nav>
-      <a href="../ai-builds.html">AI builds</a>
-      <a href="../about.html">About</a>
-      <a href="../work.html" aria-current="page">Work</a>
-      <a href="../index.html#contact">Contact</a>
-    </nav>
-  </header>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="dark page-hero">
+  <div class="wrap">
+    <a class="back" href="../projects.html">← All projects</a>
+    <p class="kicker">AtomicAds · Flagship</p>
+    <h1>Reporting Module</h1>
+    <p class="lede">I turned a one-hour manual reporting routine into a 30-second workflow.</p>
+    <dl class="meta-row"><div><dt>Company</dt><dd>AtomicAds, an AI-enabled campaign management platform</dd></div><div><dt>My role</dt><dd>Product Analyst, from the bottleneck through to iteration</dd></div><div><dt>Outcome</dt><dd>About 1 hour → under 30 seconds, 500+ reports a month</dd></div></dl>
+  </div>
+</section>
+<section class="paper">
+  <div class="wrap case">
+    <aside class="case-toc" aria-label="On this page">
+      <p class="kicker">On this page</p>
+      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a>
+    </aside>
+    <article class="case-main">
+<section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Reports for campaign teams were almost entirely manual. One report took about an hour: collecting data from several sources, formatting it by hand, validating the numbers, and preparing it for stakeholders.</p></section>
+<section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Campaign managers, who needed to understand performance.</li><li>Operations teams, who spent the time producing reports.</li><li>Business stakeholders, who used the finished reports.</li></ul></section>
+<section class="cs-sec reveal" id="context"><h2>Context</h2><p>An hour per report, repeated across teams and campaigns, is skilled time spent assembling data instead of acting on it. It also slowed decisions, because people waited on reports.</p></section>
+<section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>The three groups needed different things from one report, so it had to become a single standard.</li><li>The numbers had to be validated before stakeholders saw them.</li></ul></section>
+<section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A reporting module that automates the workflow end to end, with a standard format, so reports no longer depend on whoever knew how to build one by hand.</p></section>
+<section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Automate the workflow, not one step.</h3><p>The effort was spread across collecting, formatting and validating. Automating one step would have left the rest manual.</p><p class="tradeoff"><strong>Tradeoff.</strong> A bigger build up front.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Standardise the report.</h3><p>A standard format removes the dependency on one person's know-how and keeps results consistent.</p><p class="tradeoff"><strong>Tradeoff.</strong> Some per-person flexibility is gone.</p></div></div><div class="decision"><span class="decision-n">03</span><div><h3>Start from the workflow, not the feature request.</h3><p>I broke the process into four manual steps (collect, format, validate, prepare) and treated each as a candidate for automation.</p><p class="tradeoff"><strong>Tradeoff.</strong> It takes time with the people doing the job, which is slower than writing a spec.</p></div></div></section>
+<section class="cs-sec reveal" id="screens"><h2>Screens and interaction</h2><p>The workflow, before and after. The change was in the steps, not in the report itself.</p>
+<div class="flowp-row"><span class="flowp-label">Before</span><span class="pchip">Collect</span><span class="arrowp">→</span><span class="pchip">Format</span><span class="arrowp">→</span><span class="pchip">Validate</span><span class="arrowp">→</span><span class="pchip">Prepare</span></div>
+<div class="flowp-row"><span class="flowp-label">After</span><span class="pchip-on">Generate report</span></div></section>
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num">1 hr → 30 sec</span><span class="metric-label">per report</span></li><li class="metric"><span class="metric-num"><span data-count="500" data-suffix="+">500+</span></span><span class="metric-label">reports a month</span></li><li class="metric"><span class="metric-num">~500 hrs</span><span class="metric-label">a month of manual work at the old pace. An estimate from the original manual time.</span></li></ul></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>A bottleneck in daily operations is often a product opportunity in disguise.</li><li>Defining the problem as a whole workflow kept the solution aimed at the full hour, not one part of it.</li></ul></section>
+    </article>
+  </div>
+</section>
 
-  <main>
-
-    <section class="wrap page-hero">
-      <a class="back" href="../work.html">← Work</a>
-      <p class="pill">Flagship</p>
-      <h1>Reporting Module</h1>
-      <p class="lede">I turned a one-hour manual reporting routine into a 30-second workflow.</p>
-      <dl class="facts">
-        <div>
-          <dt>Company</dt>
-          <dd>AtomicAds, an AI-enabled campaign management platform</dd>
-        </div>
-        <div>
-          <dt>My role</dt>
-          <dd>Product Analyst, from spotting the bottleneck through to iteration</dd>
-        </div>
-        <div>
-          <dt>Outcome</dt>
-          <dd>About 1 hour → under 30 seconds per report, 500+ a month</dd>
-        </div>
-      </dl>
-    </section>
-
-    <div class="wrap">
-      <div class="prose">
-
-        <h2>The problem</h2>
-        <p>Teams running advertising campaigns on AtomicAds needed reports to understand how their campaigns were performing. Producing those reports was almost entirely manual. One report took about an hour: collecting data from different sources, formatting it by hand, validating the numbers, and preparing it for stakeholders.</p>
-
-        <h2>Why it mattered</h2>
-        <p>An hour per report, repeated across teams and campaigns, is a lot of skilled time spent assembling data instead of acting on it. It also meant slower decisions, because people waited on reports, and repetitive work that nobody wanted to own.</p>
-
-        <h2>Who it was for</h2>
-        <p>Campaign managers, who needed to understand performance. Operations teams, who spent the time producing reports. Business stakeholders, who used the finished reports.</p>
-
-        <h2>How I approached it</h2>
-        <p>I started from the workflow, not from a feature request. I broke the process into its four manual steps (collect, format, validate, prepare) and treated each one as a candidate for automation. I gathered needs from all three groups, then turned them into product requirements and user stories for engineering.</p>
-
-        <h2>Decisions and tradeoffs</h2>
-        <p><strong>Automate the whole workflow, not just the output.</strong> The effort was spread across collecting, formatting and validating, so automating one step would have left the rest manual.</p>
-        <p><strong>Standardise the report.</strong> A standard format trades some flexibility for each person in exchange for consistency. It also removes the dependency on whoever knows how to build a report by hand.</p>
-
-        <h2>What I built</h2>
-        <p>A reporting module that automates the workflow end to end. It gives users faster report generation, a standard format, and much less reliance on manual operations.</p>
-
-        <h2>Execution</h2>
-        <p>I defined the requirements and user stories, worked with engineering through the build, and supported execution and iteration after the first version.</p>
-
-        <h2>Impact</h2>
-        <div class="compare" role="img" aria-label="Report generation time: about 1 hour before, under 30 seconds after">
-          <div class="bar-row">
-            <span class="bar-label">Before</span>
-            <div class="bar"><span class="fill before" style="--w:100%"></span></div>
-            <span class="bar-value">About 1 hour</span>
-          </div>
-          <div class="bar-row">
-            <span class="bar-label">After</span>
-            <div class="bar"><span class="fill after" style="--w:2%"></span></div>
-            <span class="bar-value">Under 30 sec</span>
-          </div>
-        </div>
-        <p>Report generation time fell from about one hour to under 30 seconds. Volume is 500+ reports a month, and repetitive operational work was reduced across the teams that produced reports.</p>
-        <p>For scale: 500 reports at roughly an hour each is on the order of 500 hours of manual work a month. That is an estimate based on the original manual time.</p>
-
-        <h2>What I learned</h2>
-        <p>A bottleneck in daily operations is often a product opportunity in disguise. The most useful step was defining the problem as a workflow before it became a feature. That kept the solution aimed at the whole hour, not one part of it.</p>
-
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="site-footer">
+</main>
+<footer class="site-footer">
+  <div class="wrap">
     <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span>© 2026</span>
-  </footer>
-
+    <span><a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+  </div>
+</footer>
+<script src="../script.js" defer></script>
 </body>
 </html>

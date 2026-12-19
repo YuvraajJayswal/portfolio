@@ -1,84 +1,73 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HireSync · Yash Jaiswal</title>
-  <meta name="description" content="HireSync: an AI-assisted hiring workflow concept by Yash Jaiswal, built around one question: where should AI assist a recruiter, and where should a person decide?">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;650;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HireSync · Yash Jaiswal</title>
+<meta name="description" content="HireSync: AI that handles the recruiting busywork so people can make the hiring decisions.">
+<link rel="canonical" href="https://yuvraajjayswal.github.io/portfolio/projects/hiresync.html">
+<meta name="theme-color" content="#0a0a0b">
+<meta name="author" content="Yash Jaiswal">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Yash Jaiswal">
+<meta property="og:title" content="HireSync · Yash Jaiswal">
+<meta property="og:description" content="HireSync: AI that handles the recruiting busywork so people can make the hiring decisions.">
+<meta property="og:url" content="https://yuvraajjayswal.github.io/portfolio/projects/hiresync.html">
+<meta name="twitter:card" content="summary">
+<meta name="view-transition" content="same-origin">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+
 </head>
 <body>
-
-  <header class="site-header">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
     <a class="brand" href="../index.html">Yash Jaiswal</a>
-    <nav>
-      <a href="../ai-builds.html" aria-current="page">AI builds</a>
-      <a href="../about.html">About</a>
-      <a href="../work.html">Work</a>
-      <a href="../index.html#contact">Contact</a>
-    </nav>
-  </header>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary"><a href="../index.html">Home</a><a href="../experience.html">Experience</a><a href="../projects.html" aria-current="page">Projects</a><a href="../about.html">About</a><a href="../resume.html">Resume</a><a href="../contact.html">Contact</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="dark page-hero">
+  <div class="wrap">
+    <a class="back" href="../projects.html">← All projects</a>
+    <p class="kicker">AI workflow tool · Concept</p>
+    <h1>HireSync</h1>
+    <p class="lede">AI that handles the recruiting busywork so people can make the hiring decisions.</p>
+    <dl class="meta-row"><div><dt>Status</dt><dd>Product concept</dd></div><div><dt>Focus</dt><dd>AI agents, workflow automation, LLM assistance</dd></div><div><dt>Domain</dt><dd>Recruiting</dd></div></dl>
+  </div>
+</section>
+<section class="paper">
+  <div class="wrap case">
+    <aside class="case-toc" aria-label="On this page">
+      <p class="kicker">On this page</p>
+      <a href="#problem">Problem</a><a href="#users">Users</a><a href="#context">Context</a><a href="#constraints">Constraints</a><a href="#solution">Solution</a><a href="#decisions">Product decisions</a><a href="#screens">Screens and interaction</a><a href="#metrics">Metrics</a><a href="#learnings">Learnings</a><a href="#roadmap">Future roadmap</a>
+    </aside>
+    <article class="case-main">
+<section class="cs-sec reveal" id="problem"><h2>Problem</h2><p>Recruiting is full of repetitive work: screening candidates, organising information, preparing for interviews, and coordinating the process.</p></section>
+<section class="cs-sec reveal" id="users"><h2>Users</h2><ul><li>Recruiters, and the hiring teams they work with.</li></ul></section>
+<section class="cs-sec reveal" id="context"><h2>Context</h2><p>Time spent on repeatable steps is time taken from judgement and relationships. In hiring, the stakes for candidates are high, so a mistake is expensive.</p></section>
+<section class="cs-sec reveal" id="constraints"><h2>Constraints</h2><ul><li>People make the decisions about candidates, so AI can assist but can't be the one deciding.</li><li>Concept stage. There is no build yet, so there is no outcome to claim.</li></ul></section>
+<section class="cs-sec reveal" id="solution"><h2>Solution</h2><p>A concept for an AI-assisted hiring workflow, using LLM assistance and agent-style automation across screening, organising candidate information, interview preparation and coordination.</p></section>
+<section class="cs-sec reveal" id="decisions"><h2>Product decisions</h2><div class="decision"><span class="decision-n">01</span><div><h3>Assist, don't replace.</h3><p>AI takes on organising information and preparation. People make the decisions about candidates.</p><p class="tradeoff"><strong>Tradeoff.</strong> The product saves less time than full automation would, on purpose.</p></div></div><div class="decision"><span class="decision-n">02</span><div><h3>Start from the recruiter's workflow.</h3><p>The concept follows the steps a recruiter actually goes through, and places AI where it removes repetition.</p><p class="tradeoff"><strong>Tradeoff.</strong> It fits real steps, but it needs checking with recruiters before any build.</p></div></div><div class="decision"><span class="decision-n">03</span><div><h3>Decide where AI should stop before choosing a model.</h3><p>The boundary between assistance and replacement matters more than which model sits underneath.</p><p class="tradeoff"><strong>Tradeoff.</strong> Model choice comes later, after the boundary is agreed.</p></div></div></section>
+<section class="cs-sec reveal" id="screens"><h2>Screens and interaction</h2><p>No screens yet. The artefacts so far are the workflow map and the decision about where AI should and shouldn't act.</p></section>
+<section class="cs-sec reveal" id="metrics"><h2>Metrics</h2><ul class="metrics"><li class="metric"><span class="metric-num">Concept</span><span class="metric-label">stage. No outcome claimed.</span></li></ul></section>
+<section class="cs-sec reveal" id="learnings"><h2>Learnings</h2><ul><li>In high-stakes workflows, the central product decision is how much to automate.</li></ul></section>
+<section class="cs-sec reveal" id="roadmap"><h2>Future roadmap</h2><ul><li>Test the workflow map with recruiters before building anything.</li><li>Decide which steps AI assists first, then prototype only those.</li></ul></section>
+    </article>
+  </div>
+</section>
 
-  <main>
-
-    <section class="wrap page-hero">
-      <a class="back" href="../ai-builds.html">← AI builds</a>
-      <p class="pill muted">Concept</p>
-      <h1>HireSync</h1>
-      <p class="lede">AI that handles the recruiting busywork so people can make the hiring decisions.</p>
-      <dl class="facts">
-        <div>
-          <dt>Status</dt>
-          <dd>Product concept</dd>
-        </div>
-        <div>
-          <dt>Focus</dt>
-          <dd>AI agents, workflow automation, LLM assistance</dd>
-        </div>
-        <div>
-          <dt>Context</dt>
-          <dd>Recruiting</dd>
-        </div>
-      </dl>
-    </section>
-
-    <div class="wrap">
-      <div class="prose">
-
-        <h2>The problem</h2>
-        <p>Recruiting is full of repetitive work: screening candidates, organising information, preparing for interviews, and coordinating the process. Recruiters spend a lot of time on tasks that follow a pattern, and that is time taken away from the parts of hiring that need judgement and relationships.</p>
-
-        <h2>Who it's for</h2>
-        <p>Recruiters and the hiring teams they work with.</p>
-
-        <h2>The central question</h2>
-        <p>Where should AI assist, and where would it be wrong to let it replace a person? In hiring, the stakes for candidates are high, so that question shaped everything else in the concept.</p>
-
-        <h2>What I decided</h2>
-        <p>AI takes on organising information and preparation. People make the decisions about candidates. The concept follows the steps a recruiter actually goes through, and it places AI where it removes repetition, not where it would take over a judgement call.</p>
-
-        <h2>Solution</h2>
-        <p>A concept for an AI-assisted hiring workflow. It uses LLM-powered assistance and agent-style automation across screening, organising candidate information, interview preparation and coordination.</p>
-
-        <h2>Where it stands</h2>
-        <p>This is at concept stage. The work so far is the problem framing, the workflow mapping, and the decision about where AI should and shouldn't act. I haven't built it, and I haven't claimed any outcome.</p>
-
-        <div class="takeaway-box">
-          <p><strong>Takeaway:</strong> in high-stakes workflows, the central product decision is how much to automate. Getting the boundary between assistance and replacement right matters more than which model sits underneath.</p>
-        </div>
-
-      </div>
-    </div>
-
-  </main>
-
-  <footer class="site-footer">
+</main>
+<footer class="site-footer">
+  <div class="wrap">
     <span>Yash Jaiswal · Product Manager · Mumbai</span>
-    <span>© 2026</span>
-  </footer>
-
+    <span><a href="https://www.linkedin.com/in/yashjaiswal02/" target="_blank" rel="noopener">LinkedIn</a> · <a href="../resume.html">Resume</a> · © 2026</span>
+  </div>
+</footer>
+<script src="../script.js" defer></script>
 </body>
 </html>
