@@ -54,15 +54,19 @@ def header(R, active):
 
 
 def footer(R):
-    parts = []
+    links = "".join(f'<li><a href="{R}{href}">{label}</a></li>' for href, label, _ in S.NAV)
+    contact = ""
     if S.EMAIL:
-        parts.append(f'<a href="mailto:{S.EMAIL}">Email</a>')
-    parts.append(f'<a href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>')
-    parts.append(f'<a href="{R}resume.html">Resume</a>')
+        contact += f'<li><a href="mailto:{S.EMAIL}">{S.EMAIL}</a></li>'
+    contact += f'<li><a href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a></li>'
     return (
         '<footer class="site-footer"><div class="wrap">\n'
-        f"  <span>{S.NAME} · Product Manager · Mumbai</span>\n"
-        f'  <span>{" · ".join(parts)} · © 2026</span>\n'
+        '  <div class="footer-grid">\n'
+        f'    <div><h4>{S.NAME}</h4><p>Product Manager. I turn messy workflows and unclear problems into products people actually use.</p></div>\n'
+        f'    <nav aria-label="Footer"><h4>Site</h4><ul>{links}</ul></nav>\n'
+        f'    <div><h4>Contact</h4><ul>{contact}</ul></div>\n'
+        '  </div>\n'
+        f'  <div class="footer-legal"><span>© 2026 {S.NAME}</span><span>Mumbai, India</span></div>\n'
         "</div></footer>\n"
     )
 
@@ -111,9 +115,9 @@ def contact_band():
         "  <h2>Let's talk about product.</h2>\n"
         "  <p>Happy to talk about product problems, AI tools, and how you think about your users.</p>\n"
         '  <div class="links">\n'
-        f'    {email_button("btn-light")}\n'
-        f'    <a class="btn btn-ghost-dark" href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>\n'
-        '    <a class="btn btn-ghost-dark" href="resume.html">Resume</a>\n'
+        f'    {email_button("btn-primary")}\n'
+        f'    <a class="btn btn-secondary-dark" href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>\n'
+        '    <a class="btn btn-secondary-dark" href="resume.html">Resume</a>\n'
         "  </div>\n</div></section>\n"
     )
 
@@ -147,8 +151,8 @@ def hero():
     <h1>{S.TAGLINE}</h1>
     <p class="lede">{S.SUPPORT} I combine product thinking, analytics and AI to solve operational problems.</p>
     <div class="cta-row">
-      <a class="btn btn-light" href="projects.html">View projects →</a>
-      <a class="btn btn-ghost-dark" href="resume.html">Resume</a>
+      <a class="btn btn-primary" href="projects.html">View projects →</a>
+      <a class="btn btn-secondary-dark" href="resume.html">Resume</a>
     </div>
   </div>
   <div class="console" data-tabs>
@@ -539,8 +543,8 @@ def resume():
         + '<section class="section paper"><div class="wrap">\n'
         + '<div class="resume-card reveal">\n'
         + '  <div class="resume-bar"><strong>Yash Jaiswal · Resume (PDF)</strong>\n'
-        + f'    <div class="actions"><a class="btn btn-dark btn-sm" href="{S.RESUME_DOWNLOAD}" target="_blank" rel="noopener">Download PDF</a>'
-        + f'<a class="btn btn-ghost btn-sm" href="{S.RESUME_VIEW}" target="_blank" rel="noopener">Open in new tab</a></div>\n'
+        + f'    <div class="actions"><a class="btn btn-primary btn-sm" href="{S.RESUME_DOWNLOAD}" target="_blank" rel="noopener">Download PDF</a>'
+        + f'<a class="btn btn-secondary btn-sm" href="{S.RESUME_VIEW}" target="_blank" rel="noopener">Open in new tab</a></div>\n'
         + "  </div>\n"
         + f'  <iframe src="{S.RESUME_PREVIEW}" title="Yash Jaiswal resume, PDF preview" loading="lazy"></iframe>\n'
         + '  <p class="resume-foot">If the preview doesn\'t load, use Open in new tab.</p>\n'
@@ -560,8 +564,8 @@ def contact():
             '<div class="contact-card reveal"><p class="card-cat">Fastest</p>'
             "<h3>Email</h3>"
             f'<p class="mono" style="font-size:0.95rem;color:var(--text)">{S.EMAIL}</p>'
-            f'<div class="links" style="margin-top:auto"><a class="btn btn-dark btn-sm" href="mailto:{S.EMAIL}">Write an email</a>'
-            f'<button class="btn btn-ghost btn-sm" type="button" data-copy="{S.EMAIL}">Copy address</button></div></div>'
+            f'<div class="links" style="margin-top:auto"><a class="btn btn-primary btn-sm" href="mailto:{S.EMAIL}">Write an email</a>'
+            f'<button class="btn btn-secondary btn-sm" type="button" data-copy="{S.EMAIL}">Copy address</button></div></div>'
         )
     else:
         lede = "LinkedIn is the easiest way to reach me. Happy to talk about product problems, AI tools, and how you think about your users."

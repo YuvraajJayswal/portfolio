@@ -8,7 +8,6 @@
 
 /* Home hero */
 .hero { padding: 96px 0 104px; position: relative; overflow: hidden; border-bottom: 1px solid var(--dark-rule); }
-.hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px); background-size: 56px 56px; mask-image: radial-gradient(ellipse 75% 65% at 30% 30%, #000 30%, transparent 100%); -webkit-mask-image: radial-gradient(ellipse 75% 65% at 30% 30%, #000 30%, transparent 100%); pointer-events: none; }
 .hero .wrap { position: relative; display: grid; grid-template-columns: 1.05fr .95fr; gap: 64px; align-items: center; }
 .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 0.74rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--dark-muted); padding: 6px 12px; border: 1px solid var(--dark-rule); border-radius: 999px; }
 .dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent-ink); }
@@ -18,7 +17,7 @@
 /* Hero console with tabs */
 .console { background: var(--ink-2); border: 1px solid var(--dark-rule); border-radius: 18px; overflow: hidden; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
 .console-bar { display: flex; gap: 4px; padding: 10px; border-bottom: 1px solid var(--dark-rule); overflow-x: auto; }
-.console-tab { font-size: 0.85rem; padding: 7px 12px; border-radius: 8px; color: var(--dark-muted); white-space: nowrap; transition: color .15s, background-color .15s; }
+.console-tab { font-size: 0.85rem; padding: 7px 14px; border-radius: var(--radius-full); color: var(--dark-muted); white-space: nowrap; transition: color .15s, background-color .15s; }
 .console-tab:hover { color: #fff; }
 .console-tab[aria-selected="true"] { background: rgba(255,255,255,.1); color: #fff; }
 .console-panel { display: flex; flex-direction: column; }
@@ -48,7 +47,7 @@
 .grid-3 { grid-template-columns: repeat(3, 1fr); }
 .grid-4 { grid-template-columns: repeat(4, 1fr); }
 .card { background: #fff; border: 1px solid var(--rule); border-radius: var(--radius); padding: 28px; display: flex; flex-direction: column; gap: 12px; height: 100%; transition: border-color .2s var(--ease), box-shadow .2s var(--ease), transform .2s var(--ease); }
-a.card:hover { border-color: var(--rule-strong); box-shadow: 0 14px 36px rgba(10,10,11,.06); transform: translateY(-2px); }
+a.card:hover { border-color: var(--rule-strong); box-shadow: var(--shadow-hover); }
 .card h3 { margin-top: 2px; }
 .card p { font-size: 0.95rem; }
 .card .card-cat { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
@@ -199,3 +198,7 @@ a.feature:hover { border-color: #2a2a30; box-shadow: 0 20px 48px rgba(10,10,11,.
 /* Let long calls and demo blocks wrap instead of widening the page */
 .cs-sec, .demo, .demo-body, .case-main, .console-body { min-width: 0; }
 .demo-call { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* Pills for tags and tabs; larger radius on the flagship card */
+.feature { border-radius: var(--radius-lg); }
+.tag { border-radius: var(--radius-full); }
