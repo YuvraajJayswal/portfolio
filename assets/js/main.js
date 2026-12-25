@@ -39,20 +39,33 @@
     });
   });
 
-  /* Projects filter */
+  /* Projects: category tabs and text search combined */
   var filters = document.querySelectorAll("[data-filter]");
-  if (filters.length) {
+  var search = document.getElementById("project-search");
+  if (filters.length || search) {
     var items = document.querySelectorAll("[data-cat]");
+    var category = "all";
+    var query = "";
+    var apply = function () {
+      items.forEach(function (el) {
+        var catOk = category === "all" || el.getAttribute("data-cat") === category;
+        var text = el.getAttribute("data-q") || el.textContent.toLowerCase();
+        el.hidden = !(catOk && text.indexOf(query) !== -1);
+      });
+    };
     filters.forEach(function (btn) {
       btn.addEventListener("click", function () {
-        var want = btn.getAttribute("data-filter");
+        category = btn.getAttribute("data-filter");
         filters.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
-        items.forEach(function (el) {
-          var show = want === "all" || el.getAttribute("data-cat") === want;
-          el.hidden = !show;
-        });
+        apply();
       });
     });
+    if (search) {
+      search.addEventListener("input", function () {
+        query = search.value.trim().toLowerCase();
+        apply();
+      });
+    }
   }
 
   /* Copy email */

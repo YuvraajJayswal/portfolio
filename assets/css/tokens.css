@@ -1,43 +1,55 @@
-/* Design tokens, adapted from the consumer-marketplace design reference.
-   Canvas and ink follow the reference; the accent is the portfolio's own teal,
-   so the site has its own identity. Change values here, not in components. */
+/* Design tokens, taken from the Airbnb design reference.
+   Light canvas throughout. Change values here, not in components. */
 :root {
+  /* Brand */
+  --rausch: #ff385c;
+  --rausch-active: #e00b41;
+  --rausch-disabled: #ffd1da;
+  --error: #c13515;
+  --error-hover: #b32505;
+  --legal-link: #428bff;
+
+  /* Text */
   --ink: #222222;
-  --ink-2: #2b2b2b;
-  --paper: #ffffff;
-  --paper-2: #f7f7f7;
-  --tint: #f7f7f7;
-  --rule: #dddddd;
-  --rule-soft: #ebebeb;
-  --rule-strong: #c1c1c1;
-  --text: #222222;
   --body: #3f3f3f;
   --muted: #6a6a6a;
   --muted-soft: #929292;
 
-  --dark-text: #ffffff;
-  --dark-body: #d6d6d6;
-  --dark-muted: #a8a8a8;
-  --dark-rule: rgba(255, 255, 255, 0.14);
+  /* Surfaces and hairlines */
+  --canvas: #ffffff;
+  --surface-soft: #f7f7f7;
+  --surface-strong: #f2f2f2;
+  --hairline: #dddddd;
+  --hairline-soft: #ebebeb;
+  --border-strong: #c1c1c1;
 
-  --accent: #0f766e;
-  --accent-hover: #0b5f58;
-  --accent-ink: #5eead4;
-  --accent-soft: #e6f4f2;
+  /* Aliases used by components */
+  --text: var(--ink);
+  --paper: var(--canvas);
+  --paper-2: var(--surface-soft);
+  --tint: var(--surface-soft);
+  --rule: var(--hairline);
+  --rule-strong: var(--border-strong);
+  --accent: var(--rausch);
+  --accent-hover: var(--rausch-active);
+  --accent-ink: var(--rausch-active);
 
-  --font: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  /* Type. Airbnb Cereal VF is licensed to Airbnb and is not bundled here.
+     Inter is the design reference's named substitute until the licensed file is added. */
+  --font: 'Airbnb Cereal VF', 'Inter', Circular, -apple-system, system-ui, Roboto, 'Helvetica Neue', sans-serif;
 
-  --max: 1280px;
-  --gutter: 24px;
+  /* Shape */
   --radius-sm: 8px;
-  --radius: 14px;
+  --radius-md: 14px;
   --radius-lg: 20px;
   --radius-xl: 32px;
-  --radius-full: 999px;
-  --header-h: 80px;
-  --section: clamp(56px, 7vw, 80px);
+  --radius-full: 9999px;
+  --shadow: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px 0, rgba(0, 0, 0, 0.1) 0 4px 8px 0;
 
-  --shadow-hover: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px, rgba(0, 0, 0, 0.1) 0 4px 8px;
+  /* Layout */
+  --max: 1280px;
+  --gutter: 24px;
+  --header-h: 80px;
+  --section: 64px;
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 }

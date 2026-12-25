@@ -10,8 +10,7 @@ CSS_FILES = ["tokens.css", "base.css", "components.css", "pages.css"]
 FONTS = (
     '<link rel="preconnect" href="https://fonts.googleapis.com">\n'
     '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-    '<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;650;700'
-    '&amp;family=Geist+Mono:wght@400;500&amp;display=swap" rel="stylesheet">'
+    '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">'
 )
 
 
@@ -94,7 +93,7 @@ def section_head(kicker, h2, p="", link=None):
 
 def page_hero(kicker, h1, lede):
     return (
-        '<section class="dark page-hero"><div class="wrap">\n'
+        '<section class="page-hero"><div class="wrap">\n'
         f'  <p class="kicker">{kicker}</p>\n'
         f"  <h1>{h1}</h1>\n"
         f'  <p class="lede">{lede}</p>\n'
@@ -110,14 +109,14 @@ def email_button(cls):
 
 def contact_band():
     return (
-        '<section class="dark cta-band" id="contact"><div class="wrap">\n'
+        '<section class="cta-band" id="contact"><div class="wrap">\n'
         '  <p class="kicker">Contact</p>\n'
         "  <h2>Let's talk about product.</h2>\n"
         "  <p>Happy to talk about product problems, AI tools, and how you think about your users.</p>\n"
         '  <div class="links">\n'
         f'    {email_button("btn-primary")}\n'
-        f'    <a class="btn btn-secondary-dark" href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>\n'
-        '    <a class="btn btn-secondary-dark" href="resume.html">Resume</a>\n'
+        f'    <a class="btn btn-secondary" href="{S.LINKEDIN}" target="_blank" rel="noopener">LinkedIn</a>\n'
+        '    <a class="btn btn-secondary" href="resume.html">Resume</a>\n'
         "  </div>\n</div></section>\n"
     )
 
@@ -145,14 +144,14 @@ def hero():
             f'<a href="{t["href"]}">Read the case study →</a></div>\n'
             "</div>\n"
         )
-    return f'''<section class="dark hero"><div class="wrap">
+    return f'''<section class="hero"><div class="wrap">
   <div>
     <p class="eyebrow"><span class="dot" aria-hidden="true"></span>Product Manager · AI products and operations tools</p>
     <h1>{S.TAGLINE}</h1>
     <p class="lede">{S.SUPPORT} I combine product thinking, analytics and AI to solve operational problems.</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="projects.html">View projects →</a>
-      <a class="btn btn-secondary-dark" href="resume.html">Resume</a>
+      <a class="btn btn-secondary" href="resume.html">Resume</a>
     </div>
   </div>
   <div class="console" data-tabs>
@@ -222,7 +221,8 @@ AI_SLUGS = {"spendops", "hiresync", "resume-modifier", "meeting-summarizer"}
 def case_card(c):
     slug = c["slug"]
     status = CARD_STATUS[slug]
-    return f'''<a class="card reveal" href="projects/{slug}.html"{' data-cat="ai"' if slug in AI_SLUGS else ' data-cat="ops"'}>
+    q = (c["title"] + " " + c["lede"] + " " + CARD_CAT[slug] + " " + status).replace("&amp;", "&").lower()
+    return f'''<a class="card reveal" href="projects/{slug}.html" data-q="{q}"{' data-cat="ai"' if slug in AI_SLUGS else ' data-cat="ops"'}>
   <p class="card-cat">{CARD_CAT[slug]}</p>
   <span class="tag{' muted' if status == 'Shipped' else ''}">{status}</span>
   <h3>{c["title"]}</h3>
@@ -375,6 +375,14 @@ def experience():
 
 def projects():
     cards = "".join(case_card(c) for c in C.CASES)
+    search = (
+        '<form class="search" role="search" onsubmit="return false">'
+        '<label class="sr-only" for="project-search">Search case studies</label>'
+        '<input id="project-search" type="search" placeholder="Search case studies" autocomplete="off">'
+        '<button class="orb" type="submit" aria-label="Search"><svg viewBox="0 0 32 32" aria-hidden="true">'
+        '<path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M13 23a10 10 0 1 0 0-20 10 10 0 0 0 0 20zm7-3 8 8"/>'
+        '</svg></button></form>\n'
+    )
     filters = (
         '<div class="filters" role="group" aria-label="Filter projects">'
         '<button class="filter" data-filter="all" aria-pressed="true">All</button>'
@@ -386,8 +394,8 @@ def projects():
         page_hero("Projects", "Case studies, from problem to outcome.",
                   "Each case study covers the problem, the users, the constraints, the decisions, the metrics and what I learned.")
         + '<section class="section paper"><div class="wrap">\n'
-        + filters
-        + f'<div class="grid grid-3">{cards}</div>\n'
+        + search + filters
+        + f'<div class="grid grid-3" id="project-grid">{cards}</div>\n'
         + "</div></section>\n"
         + contact_band()
     )
@@ -479,7 +487,7 @@ def case_page(c):
     )
 
     facts = "".join(f"<div><dt>{l}</dt><dd>{v}</dd></div>" for l, v in c["facts"])
-    body = f'''<section class="dark page-hero"><div class="wrap">
+    body = f'''<section class="page-hero"><div class="wrap">
   <a class="back" href="../projects.html">← All projects</a>
   <p class="kicker">{c["kicker"]}</p>
   <h1>{c["title"]}</h1>
@@ -563,7 +571,7 @@ def contact():
         email_card = (
             '<div class="contact-card reveal"><p class="card-cat">Fastest</p>'
             "<h3>Email</h3>"
-            f'<p class="mono" style="font-size:0.95rem;color:var(--text)">{S.EMAIL}</p>'
+            f'<p style="font-size:16px;color:var(--ink)">{S.EMAIL}</p>'
             f'<div class="links" style="margin-top:auto"><a class="btn btn-primary btn-sm" href="mailto:{S.EMAIL}">Write an email</a>'
             f'<button class="btn btn-secondary btn-sm" type="button" data-copy="{S.EMAIL}">Copy address</button></div></div>'
         )
